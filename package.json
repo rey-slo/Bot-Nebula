@@ -1,0 +1,22 @@
+{
+  "name": "bot-moderacion-discord-v14",
+  "version": "1.0.0",
+  "description": "Bot profesional de moderación para Discord con discord.js v14 y Slash Commands",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "discord.js": "^14.28.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  },
+  "allowScripts": {
+    "protobufjs@7.6.6": true
+  }
+}

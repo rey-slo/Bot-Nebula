@@ -1,0 +1,6088 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "889563681715781652": {
+        "userId": "889563681715781652",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "chatter_500",
+          "voice_60",
+          "voice_600",
+          "level_5",
+          "level_15",
+          "top_10",
+          "level_30"
+        ],
+        "recognitions": [
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1795983197042
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795973414701
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1795973414700
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795973414700
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1795973414700
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795973414700
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1795973414700
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795973414700
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795973414700
+          }
+        ]
+      },
+      "1379285679275507773": {
+        "userId": "1379285679275507773",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "chatter_500",
+          "voice_60",
+          "voice_600",
+          "level_5",
+          "level_15",
+          "top_10",
+          "level_30"
+        ],
+        "recognitions": [
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1796036262305
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795973414701
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1795973414701
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795973414701
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1795973414701
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795973414701
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1795973414701
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795973414701
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795973414701
+          }
+        ]
+      },
+      "1469770615798890790": {
+        "userId": "1469770615798890790",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "chatter_500",
+          "voice_60",
+          "voice_600",
+          "level_5",
+          "level_15",
+          "top_10",
+          "level_30"
+        ],
+        "recognitions": [
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1796368525894
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795974544885
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1795974544885
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795974544885
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1795974544885
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795974544885
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1795974544885
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795974544885
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795974544885
+          }
+        ]
+      },
+      "1200856869716115569": {
+        "userId": "1200856869716115569",
+        "activeDaysStreak": 7,
+        "bestStreak": 7,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "level_5",
+          "top_10",
+          "voice_60",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796504796032
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796075775288
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795974543223
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795974543222
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795974543222
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795974543222
+          }
+        ]
+      },
+      "308322153621749760": {
+        "userId": "308322153621749760",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-11-30",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796003197605
+          }
+        ]
+      },
+      "1438391540681805967": {
+        "userId": "1438391540681805967",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "chatter_500",
+          "voice_60",
+          "level_5",
+          "level_15",
+          "top_10",
+          "voice_600"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796365900019
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795976174904
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1795976174903
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795976174903
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795976174903
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1795976174903
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795976174903
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795976174903
+          }
+        ]
+      },
+      "1387831626070753361": {
+        "userId": "1387831626070753361",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "voice_60",
+          "level_5",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795977309700
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795977309700
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795977309700
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795977309700
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795977309700
+          }
+        ]
+      },
+      "1414361883116441702": {
+        "userId": "1414361883116441702",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795978025570
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795978025570
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795978025570
+          }
+        ]
+      },
+      "1067602774608576613": {
+        "userId": "1067602774608576613",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "level_5",
+          "top_10",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796149864088
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796090305890
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795978384368
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795978384368
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795978384368
+          }
+        ]
+      },
+      "880976090863112212": {
+        "userId": "880976090863112212",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-29",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "level_5",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795982164995
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795982164995
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795982164995
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795982164995
+          }
+        ]
+      },
+      "666063885429768230": {
+        "userId": "666063885429768230",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "voice_60",
+          "voice_600",
+          "level_5",
+          "level_15",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795984361728
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1795984361728
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795984361728
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1795984361728
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795984361728
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795984361728
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795984361728
+          }
+        ]
+      },
+      "1537100498480668724": {
+        "userId": "1537100498480668724",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "level_5",
+          "top_10",
+          "voice_60",
+          "level_15",
+          "voice_600"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796374601740
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796353418793
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796252881430
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796067267015
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795984638773
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795984638773
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795984638773
+          }
+        ]
+      },
+      "1377142488237735956": {
+        "userId": "1377142488237735956",
+        "activeDaysStreak": 7,
+        "bestStreak": 7,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "chatter_500",
+          "voice_60",
+          "level_5",
+          "level_15",
+          "top_10",
+          "voice_600",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796447607270
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796076675445
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795986052894
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1795986052894
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795986052894
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795986052894
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1795986052894
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795986052894
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795986052894
+          }
+        ]
+      },
+      "1235660040686272573": {
+        "userId": "1235660040686272573",
+        "activeDaysStreak": 2,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795986216539
+          }
+        ]
+      },
+      "990643928283897876": {
+        "userId": "990643928283897876",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796090830143
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795986417166
+          }
+        ]
+      },
+      "1539438688990273598": {
+        "userId": "1539438688990273598",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-29",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795986621127
+          }
+        ]
+      },
+      "1393506171431813240": {
+        "userId": "1393506171431813240",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795987449498
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795987449498
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1795987449498
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795987449498
+          }
+        ]
+      },
+      "588961506922594314": {
+        "userId": "588961506922594314",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5",
+          "top_10",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796343037903
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796142398886
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795988915379
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795988915379
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795988915379
+          }
+        ]
+      },
+      "755961094052380763": {
+        "userId": "755961094052380763",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1795989979280
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795989979280
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795989979280
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795989979280
+          }
+        ]
+      },
+      "786059367299678221": {
+        "userId": "786059367299678221",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "754543849711337543": {
+        "userId": "754543849711337543",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5",
+          "top_10",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796422945719
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796090292572
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1795991389054
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1795991389054
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795991389054
+          }
+        ]
+      },
+      "377495586758328321": {
+        "userId": "377495586758328321",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795992745704
+          }
+        ]
+      },
+      "931725946854211594": {
+        "userId": "931725946854211594",
+        "activeDaysStreak": 4,
+        "bestStreak": 4,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "level_5",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796173050009
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796171729726
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796171369646
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795995830769
+          }
+        ]
+      },
+      "1345711347522080922": {
+        "userId": "1345711347522080922",
+        "activeDaysStreak": 5,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795996124081
+          }
+        ]
+      },
+      "1362240243549339690": {
+        "userId": "1362240243549339690",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "chatter_100",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796090343348
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796003162288
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796003112111
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795996999494
+          }
+        ]
+      },
+      "290343225690947584": {
+        "userId": "290343225690947584",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-29",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795997614335
+          }
+        ]
+      },
+      "751647293517856788": {
+        "userId": "751647293517856788",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796423434808
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796084221932
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796081701377
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1795998381710
+          }
+        ]
+      },
+      "578334344087732236": {
+        "userId": "578334344087732236",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-02",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796005227901
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796005227901
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796005227901
+          }
+        ]
+      },
+      "1183154339569729670": {
+        "userId": "1183154339569729670",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796005417238
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796005417238
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796005417238
+          }
+        ]
+      },
+      "657052663267196938": {
+        "userId": "657052663267196938",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1298339348865093645": {
+        "userId": "1298339348865093645",
+        "activeDaysStreak": 4,
+        "bestStreak": 4,
+        "lastActiveDate": "2026-12-02",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796009470361
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796009470361
+          }
+        ]
+      },
+      "482343426826960928": {
+        "userId": "482343426826960928",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796012477691
+          }
+        ]
+      },
+      "754546992012591155": {
+        "userId": "754546992012591155",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796012485544
+          }
+        ]
+      },
+      "691402382411694082": {
+        "userId": "691402382411694082",
+        "activeDaysStreak": 5,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796136753923
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796013545047
+          }
+        ]
+      },
+      "1232512427996745750": {
+        "userId": "1232512427996745750",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-29",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796013602579
+          }
+        ]
+      },
+      "1358775849469476957": {
+        "userId": "1358775849469476957",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-29",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796013858461
+          }
+        ]
+      },
+      "1540824428215144479": {
+        "userId": "1540824428215144479",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796337682193
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796337502174
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796054279151
+          }
+        ]
+      },
+      "901617216242483202": {
+        "userId": "901617216242483202",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796017555247
+          }
+        ]
+      },
+      "1560465105219625110": {
+        "userId": "1560465105219625110",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-30",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796019476187
+          }
+        ]
+      },
+      "893949810074324992": {
+        "userId": "893949810074324992",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-30",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796048139572
+          }
+        ]
+      },
+      "759590521508986880": {
+        "userId": "759590521508986880",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796048452182
+          }
+        ]
+      },
+      "749749396349911062": {
+        "userId": "749749396349911062",
+        "activeDaysStreak": 5,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796052912005
+          }
+        ]
+      },
+      "1186907579834699857": {
+        "userId": "1186907579834699857",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-30",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796054903472
+          }
+        ]
+      },
+      "903263654517022751": {
+        "userId": "903263654517022751",
+        "activeDaysStreak": 1,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796056798518
+          }
+        ]
+      },
+      "1362554031817359613": {
+        "userId": "1362554031817359613",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796179834051
+          }
+        ]
+      },
+      "877633312955437106": {
+        "userId": "877633312955437106",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796058642247
+          }
+        ]
+      },
+      "1218187201091993640": {
+        "userId": "1218187201091993640",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-30",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796059285668
+          }
+        ]
+      },
+      "1489378024775356466": {
+        "userId": "1489378024775356466",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-30",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796060528747
+          }
+        ]
+      },
+      "1425233071283638343": {
+        "userId": "1425233071283638343",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796336887141
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796336587115
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796071904934
+          }
+        ]
+      },
+      "1563512704025764012": {
+        "userId": "1563512704025764012",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "idea_architect",
+          "level_5",
+          "voice_60",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796423329789
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796337442171
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796251450332
+          },
+          {
+            "id": "idea_architect",
+            "name": "Arquitecto de Ideas",
+            "unlockedAt": 1796161712592
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796081506345
+          }
+        ]
+      },
+      "416391697090740225": {
+        "userId": "416391697090740225",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-02",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796081871922
+          }
+        ]
+      },
+      "1156680667967533127": {
+        "userId": "1156680667967533127",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-30",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "762678139901706240": {
+        "userId": "762678139901706240",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-11-30",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796090261642
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796090261642
+          }
+        ]
+      },
+      "832057800234500136": {
+        "userId": "832057800234500136",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-02",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796090371882
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796090371882
+          }
+        ]
+      },
+      "765734127805923359": {
+        "userId": "765734127805923359",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796102675357
+          }
+        ]
+      },
+      "1450292357508628525": {
+        "userId": "1450292357508628525",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796107714918
+          }
+        ]
+      },
+      "751624035976216688": {
+        "userId": "751624035976216688",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796143199500
+          }
+        ]
+      },
+      "753624848596729977": {
+        "userId": "753624848596729977",
+        "activeDaysStreak": 4,
+        "bestStreak": 4,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796279453986
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796252926436
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796251726305
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796143594437
+          }
+        ]
+      },
+      "405554881580236800": {
+        "userId": "405554881580236800",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796151662442
+          }
+        ]
+      },
+      "1328479949148913716": {
+        "userId": "1328479949148913716",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796151890122
+          }
+        ]
+      },
+      "451115694126530571": {
+        "userId": "451115694126530571",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796156075852
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796153975216
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796152889695
+          }
+        ]
+      },
+      "892970379004481577": {
+        "userId": "892970379004481577",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1303461822430449668": {
+        "userId": "1303461822430449668",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796159813053
+          }
+        ]
+      },
+      "295370859877761024": {
+        "userId": "295370859877761024",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796162797007
+          }
+        ]
+      },
+      "790776876162744361": {
+        "userId": "790776876162744361",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-02",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796166913610
+          }
+        ]
+      },
+      "1557965987977105460": {
+        "userId": "1557965987977105460",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796167637798
+          }
+        ]
+      },
+      "1192301862397952012": {
+        "userId": "1192301862397952012",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-01",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796169677787
+          }
+        ]
+      },
+      "1546378621382430781": {
+        "userId": "1546378621382430781",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1467708847316799722": {
+        "userId": "1467708847316799722",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1214671608686321704": {
+        "userId": "1214671608686321704",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-02",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796214867569
+          }
+        ]
+      },
+      "1177336963200729148": {
+        "userId": "1177336963200729148",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-02",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796230278856
+          }
+        ]
+      },
+      "559848873938649088": {
+        "userId": "559848873938649088",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-02",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796233764029
+          }
+        ]
+      },
+      "1558249265766334464": {
+        "userId": "1558249265766334464",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-02",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1413309984984399923": {
+        "userId": "1413309984984399923",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796336197080
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796252746416
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796251066250
+          }
+        ]
+      },
+      "800064514681995265": {
+        "userId": "800064514681995265",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1127807600411545630": {
+        "userId": "1127807600411545630",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796252692416
+          }
+        ]
+      },
+      "1414420723451297803": {
+        "userId": "1414420723451297803",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "990497396981125170": {
+        "userId": "990497396981125170",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796355473989
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796354693918
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796272751155
+          }
+        ]
+      },
+      "736825898812309564": {
+        "userId": "736825898812309564",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796283525551
+          }
+        ]
+      },
+      "1523151320150835320": {
+        "userId": "1523151320150835320",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796327886635
+          }
+        ]
+      },
+      "750118301958668449": {
+        "userId": "750118301958668449",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "top_10",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796424169890
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796423104753
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796340142409
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796338702268
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796336962145
+          }
+        ]
+      },
+      "755880986755203094": {
+        "userId": "755880986755203094",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796338723009
+          }
+        ]
+      },
+      "303214493561913346": {
+        "userId": "303214493561913346",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796342917723
+          }
+        ]
+      },
+      "1484399634158981173": {
+        "userId": "1484399634158981173",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796344799797
+          }
+        ]
+      },
+      "856411874454011945": {
+        "userId": "856411874454011945",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-03",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796347588387
+          }
+        ]
+      },
+      "1244817507970318431": {
+        "userId": "1244817507970318431",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "644012133482496051": {
+        "userId": "644012133482496051",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796360473122
+          }
+        ]
+      },
+      "977679306933272637": {
+        "userId": "977679306933272637",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796367760338
+          }
+        ]
+      },
+      "288844646506037248": {
+        "userId": "288844646506037248",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1340448639486787705": {
+        "userId": "1340448639486787705",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1490000360587132928": {
+        "userId": "1490000360587132928",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796402373764
+          }
+        ]
+      },
+      "1532796787751129197": {
+        "userId": "1532796787751129197",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796419727422
+          }
+        ]
+      }
+    },
+    "1560490268409598072": {
+      "1200856869716115569": {
+        "userId": "1200856869716115569",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796054441799
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796054441799
+          }
+        ]
+      }
+    },
+    "1577587173664886845": {
+      "1438391540681805967": {
+        "userId": "1438391540681805967",
+        "activeDaysStreak": 12,
+        "bestStreak": 12,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "chatter_100",
+          "level_5",
+          "voice_60",
+          "chatter_500",
+          "level_15",
+          "voice_600",
+          "level_30",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796728596325
+          },
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1796679103539
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796532041993
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796492571504
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1796484507153
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796416610814
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796413779150
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796341502587
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796222700838
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796222700838
+          }
+        ]
+      },
+      "1200856869716115569": {
+        "userId": "1200856869716115569",
+        "activeDaysStreak": 12,
+        "bestStreak": 12,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "level_5",
+          "voice_60",
+          "chatter_100",
+          "level_15",
+          "voice_600",
+          "streak_7",
+          "chatter_500"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1796837698565
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796738246377
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796663674359
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796603165330
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796329436948
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796233756949
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796233576909
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796222863809
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796222863809
+          }
+        ]
+      },
+      "1469770615798890790": {
+        "userId": "1469770615798890790",
+        "activeDaysStreak": 12,
+        "bestStreak": 12,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "voice_60",
+          "level_5",
+          "chatter_100",
+          "level_15",
+          "voice_600",
+          "streak_7",
+          "chatter_500",
+          "level_30"
+        ],
+        "recognitions": [
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1796802845318
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1796762645532
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796732404991
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796519050852
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796518870834
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796493088330
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796412349753
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796411449568
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796224486332
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796224486332
+          }
+        ]
+      },
+      "1377142488237735956": {
+        "userId": "1377142488237735956",
+        "activeDaysStreak": 12,
+        "bestStreak": 12,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "voice_60",
+          "level_5",
+          "chatter_100",
+          "level_15",
+          "chatter_500",
+          "streak_7",
+          "voice_600",
+          "level_30"
+        ],
+        "recognitions": [
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1797086329513
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796788515853
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796706258082
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1796665983664
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796650977694
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796338168262
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796232601688
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796232001552
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796225106080
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796225106080
+          }
+        ]
+      },
+      "957439663239491607": {
+        "userId": "957439663239491607",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "top_10",
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796232690343
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796231971544
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796231282538
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796228430659
+          }
+        ]
+      },
+      "889563681715781652": {
+        "userId": "889563681715781652",
+        "activeDaysStreak": 11,
+        "bestStreak": 11,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "level_5",
+          "voice_60",
+          "chatter_100",
+          "level_15",
+          "voice_600",
+          "chatter_500",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796793707206
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1796764638505
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796755926046
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796612133033
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796505049003
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796418273965
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796418033933
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796329477227
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796329477227
+          }
+        ]
+      },
+      "1537100498480668724": {
+        "userId": "1537100498480668724",
+        "activeDaysStreak": 11,
+        "bestStreak": 11,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "voice_60",
+          "level_5",
+          "voice_600",
+          "level_15",
+          "chatter_100",
+          "level_30",
+          "chatter_500",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796814038184
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1796701316195
+          },
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1796662687953
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796503164140
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796460853574
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796458693073
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796417253820
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796416490775
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796329933138
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796329933138
+          }
+        ]
+      },
+      "1379285679275507773": {
+        "userId": "1379285679275507773",
+        "activeDaysStreak": 11,
+        "bestStreak": 11,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "voice_60",
+          "level_5",
+          "chatter_100",
+          "level_15",
+          "voice_600",
+          "chatter_500",
+          "streak_7",
+          "level_30"
+        ],
+        "recognitions": [
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1797043168255
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796809169227
+          },
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1796743493356
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796595524469
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796540247588
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796488619861
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796412124697
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796411194524
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796330121505
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796330121505
+          }
+        ]
+      },
+      "588961506922594314": {
+        "userId": "588961506922594314",
+        "activeDaysStreak": 11,
+        "bestStreak": 11,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "level_5",
+          "voice_60",
+          "chatter_100",
+          "streak_7",
+          "level_15",
+          "voice_600",
+          "chatter_500"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1797001479347
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796940115030
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796915210119
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796800454380
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796601296818
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796601060497
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796549435632
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796342999240
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796342999240
+          }
+        ]
+      },
+      "1414361883116441702": {
+        "userId": "1414361883116441702",
+        "activeDaysStreak": 11,
+        "bestStreak": 11,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "level_5",
+          "voice_60",
+          "chatter_100",
+          "streak_7",
+          "level_15",
+          "chatter_500"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1796922795996
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796865792326
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796817071904
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796512533313
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796492931870
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796444964518
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796346870052
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796346870051
+          }
+        ]
+      },
+      "1067602774608576613": {
+        "userId": "1067602774608576613",
+        "activeDaysStreak": 11,
+        "bestStreak": 11,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "chatter_100",
+          "streak_7",
+          "chatter_500"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1796997378884
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796841308728
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796498849636
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796431836117
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796431172081
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796420836497
+          }
+        ]
+      },
+      "644012133482496051": {
+        "userId": "644012133482496051",
+        "activeDaysStreak": 10,
+        "bestStreak": 10,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "chatter_100",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796882797477
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796850877087
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796611342142
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796442072103
+          }
+        ]
+      },
+      "1350167979123413004": {
+        "userId": "1350167979123413004",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796408379129
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796408067654
+          }
+        ]
+      },
+      "1340448639486787705": {
+        "userId": "1340448639486787705",
+        "activeDaysStreak": 8,
+        "bestStreak": 8,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796938388867
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796769012057
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796768591987
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796460354251
+          }
+        ]
+      },
+      "754543849711337543": {
+        "userId": "754543849711337543",
+        "activeDaysStreak": 10,
+        "bestStreak": 10,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5",
+          "voice_600",
+          "level_15",
+          "top_10",
+          "idea_architect",
+          "streak_7",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1797032866437
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796915081227
+          },
+          {
+            "id": "idea_architect",
+            "name": "Arquitecto de Ideas",
+            "unlockedAt": 1796845120601
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796662967451
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796661078520
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796656964105
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796527871678
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796527871678
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796460610420
+          }
+        ]
+      },
+      "1216401460657651853": {
+        "userId": "1216401460657651853",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1387831626070753361": {
+        "userId": "1387831626070753361",
+        "activeDaysStreak": 4,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1797034916370
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796913949858
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796750898168
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796408167984
+          }
+        ]
+      },
+      "753624848596729977": {
+        "userId": "753624848596729977",
+        "activeDaysStreak": 10,
+        "bestStreak": 10,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "chatter_100",
+          "level_5",
+          "streak_7",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796915630204
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796914189909
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796447921726
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796433765808
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796418379800
+          }
+        ]
+      },
+      "801837298681249823": {
+        "userId": "801837298681249823",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "377495586758328321": {
+        "userId": "377495586758328321",
+        "activeDaysStreak": 1,
+        "bestStreak": 8,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796960409425
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796775778043
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796774997924
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796409587348
+          }
+        ]
+      },
+      "631155374875213828": {
+        "userId": "631155374875213828",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1462281564590444637": {
+        "userId": "1462281564590444637",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "903263654517022751": {
+        "userId": "903263654517022751",
+        "activeDaysStreak": 5,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796408262686
+          }
+        ]
+      },
+      "749749396349911062": {
+        "userId": "749749396349911062",
+        "activeDaysStreak": 10,
+        "bestStreak": 10,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "chatter_100",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796920715195
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796568597652
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796568399967
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796512815803
+          }
+        ]
+      },
+      "750118301958668449": {
+        "userId": "750118301958668449",
+        "activeDaysStreak": 4,
+        "bestStreak": 4,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "top_10",
+          "level_15",
+          "voice_600",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796511688067
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796490201270
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796489541151
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796432706295
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796429765804
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796429345730
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796414170472
+          }
+        ]
+      },
+      "1425233071283638343": {
+        "userId": "1425233071283638343",
+        "activeDaysStreak": 1,
+        "bestStreak": 7,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "top_10",
+          "first_signal",
+          "voice_60",
+          "level_5",
+          "chatter_100",
+          "level_15",
+          "voice_600",
+          "streak_7",
+          "level_30"
+        ],
+        "recognitions": [
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1796952207452
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796936247104
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796620130181
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796607076806
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796604061173
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796440957917
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796440837894
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796408173612
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796407653852
+          }
+        ]
+      },
+      "666063885429768230": {
+        "userId": "666063885429768230",
+        "activeDaysStreak": 10,
+        "bestStreak": 10,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "top_10",
+          "voice_60",
+          "level_5",
+          "first_signal",
+          "voice_600",
+          "level_15",
+          "chatter_100",
+          "level_30",
+          "streak_7",
+          "chatter_500"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_500",
+            "name": "Transmisor Galáctico",
+            "unlockedAt": 1797009993293
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796880805721
+          },
+          {
+            "id": "level_30",
+            "name": "Comandante Astral",
+            "unlockedAt": 1796843883811
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796700941103
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796539362505
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796535822243
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796418301242
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796412244724
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796411224527
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796407653852
+          }
+        ]
+      },
+      "730233630202527775": {
+        "userId": "730233630202527775",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796750148780
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796749728689
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796407886560
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796407886559
+          }
+        ]
+      },
+      "260896750863253505": {
+        "userId": "260896750863253505",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796407745577
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796407745577
+          }
+        ]
+      },
+      "1235660040686272573": {
+        "userId": "1235660040686272573",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796424279574
+          }
+        ]
+      },
+      "601613256553136139": {
+        "userId": "601613256553136139",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796966918408
+          }
+        ]
+      },
+      "1211166028315238521": {
+        "userId": "1211166028315238521",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796407689940
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796407689940
+          }
+        ]
+      },
+      "1345711347522080922": {
+        "userId": "1345711347522080922",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796407714273
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796407714273
+          }
+        ]
+      },
+      "1347554564559343628": {
+        "userId": "1347554564559343628",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796408132088
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796408043557
+          }
+        ]
+      },
+      "931725946854211594": {
+        "userId": "931725946854211594",
+        "activeDaysStreak": 10,
+        "bestStreak": 10,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "streak_7",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1797010761314
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796896700687
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796689238526
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796686718175
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796408675452
+          }
+        ]
+      },
+      "588885153456324649": {
+        "userId": "588885153456324649",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796408987601
+          }
+        ]
+      },
+      "800064514681995265": {
+        "userId": "800064514681995265",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5",
+          "voice_600",
+          "level_15"
+        ],
+        "recognitions": [
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1797133683021
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1797129827130
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796610467620
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796610107515
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796417823855
+          }
+        ]
+      },
+      "295370859877761024": {
+        "userId": "295370859877761024",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796409744370
+          }
+        ]
+      },
+      "1354529750416232669": {
+        "userId": "1354529750416232669",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796410842170
+          }
+        ]
+      },
+      "795078514147065909": {
+        "userId": "795078514147065909",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-06",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796410902248
+          }
+        ]
+      },
+      "308322153621749760": {
+        "userId": "308322153621749760",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796411422248
+          }
+        ]
+      },
+      "1127807600411545630": {
+        "userId": "1127807600411545630",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796413612311
+          }
+        ]
+      },
+      "559848873938649088": {
+        "userId": "559848873938649088",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "top_10",
+          "voice_60",
+          "level_5",
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796422267267
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796418333967
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796417313836
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796414615253
+          }
+        ]
+      },
+      "1473762220138823710": {
+        "userId": "1473762220138823710",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796413868920
+          }
+        ]
+      },
+      "405554881580236800": {
+        "userId": "405554881580236800",
+        "activeDaysStreak": 8,
+        "bestStreak": 8,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1797037482256
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796414185414
+          }
+        ]
+      },
+      "281527638273687552": {
+        "userId": "281527638273687552",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796414943571
+          }
+        ]
+      },
+      "1484399634158981173": {
+        "userId": "1484399634158981173",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796415203777
+          }
+        ]
+      },
+      "1433565127675875368": {
+        "userId": "1433565127675875368",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "voice_60",
+          "level_5",
+          "top_10",
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796787692688
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796424154888
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796422654675
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796420839381
+          }
+        ]
+      },
+      "1414420723451297803": {
+        "userId": "1414420723451297803",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-06",
+        "unlockedAchievements": [
+          "first_signal",
+          "top_10",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796421664511
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796420884388
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796419864220
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796418301285
+          }
+        ]
+      },
+      "1183154339569729670": {
+        "userId": "1183154339569729670",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796418548351
+          }
+        ]
+      },
+      "990497396981125170": {
+        "userId": "990497396981125170",
+        "activeDaysStreak": 1,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5",
+          "chatter_100",
+          "top_10"
+        ],
+        "recognitions": [
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796517565687
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796514385356
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796423869862
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796423209771
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796419729208
+          }
+        ]
+      },
+      "1362240243549339690": {
+        "userId": "1362240243549339690",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796854415405
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796848984203
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796477340823
+          }
+        ]
+      },
+      "751647293517856788": {
+        "userId": "751647293517856788",
+        "activeDaysStreak": 2,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "top_10",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796512435176
+          },
+          {
+            "id": "top_10",
+            "name": "Pilar de Nébula",
+            "unlockedAt": 1796443025119
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796439922705
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796438722488
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796426610263
+          }
+        ]
+      },
+      "1563512704025764012": {
+        "userId": "1563512704025764012",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796426082150
+          }
+        ]
+      },
+      "1523151320150835320": {
+        "userId": "1523151320150835320",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796429001360
+          }
+        ]
+      },
+      "755880986755203094": {
+        "userId": "755880986755203094",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796427042243
+          }
+        ]
+      },
+      "1413309984984399923": {
+        "userId": "1413309984984399923",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5",
+          "chatter_100",
+          "level_15",
+          "voice_600"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1797137763806
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1797128101779
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796946176091
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796834353329
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796834353329
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796427294909
+          }
+        ]
+      },
+      "1468294956522278934": {
+        "userId": "1468294956522278934",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796430500320
+          }
+        ]
+      },
+      "1450292357508628525": {
+        "userId": "1450292357508628525",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "voice_60",
+          "level_5",
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796937227415
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796440162755
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796439142577
+          }
+        ]
+      },
+      "452511818934386691": {
+        "userId": "452511818934386691",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796436731227
+          }
+        ]
+      },
+      "755961094052380763": {
+        "userId": "755961094052380763",
+        "activeDaysStreak": 2,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796863333414
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796754125822
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796495060624
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796437432232
+          }
+        ]
+      },
+      "150502068459667456": {
+        "userId": "150502068459667456",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796447645444
+          }
+        ]
+      },
+      "1358775849469476957": {
+        "userId": "1358775849469476957",
+        "activeDaysStreak": 1,
+        "bestStreak": 4,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796442563327
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796442323266
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796438876866
+          }
+        ]
+      },
+      "1545200591339393046": {
+        "userId": "1545200591339393046",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796440072425
+          }
+        ]
+      },
+      "790776876162744361": {
+        "userId": "790776876162744361",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-07",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796440932513
+          }
+        ]
+      },
+      "754769342587076659": {
+        "userId": "754769342587076659",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-07",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796441315931
+          }
+        ]
+      },
+      "1008061739025322116": {
+        "userId": "1008061739025322116",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-04",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796442908906
+          }
+        ]
+      },
+      "765734127805923359": {
+        "userId": "765734127805923359",
+        "activeDaysStreak": 9,
+        "bestStreak": 9,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796940539922
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796600683059
+          }
+        ]
+      },
+      "1298339348865093645": {
+        "userId": "1298339348865093645",
+        "activeDaysStreak": 1,
+        "bestStreak": 7,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "chatter_100",
+          "level_15",
+          "voice_600",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1796897735795
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1796873619074
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796807256335
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796703984682
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796525666482
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796524766391
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796445865224
+          }
+        ]
+      },
+      "1578630393672769549": {
+        "userId": "1578630393672769549",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796446776629
+          }
+        ]
+      },
+      "617452880005169163": {
+        "userId": "617452880005169163",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "303214493561913346": {
+        "userId": "303214493561913346",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796447361273
+          }
+        ]
+      },
+      "1393506171431813240": {
+        "userId": "1393506171431813240",
+        "activeDaysStreak": 2,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796448530938
+          }
+        ]
+      },
+      "482343426826960928": {
+        "userId": "482343426826960928",
+        "activeDaysStreak": 4,
+        "bestStreak": 4,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796661235640
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796566589765
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796450088014
+          }
+        ]
+      },
+      "401262524432908300": {
+        "userId": "401262524432908300",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "759590521508986880": {
+        "userId": "759590521508986880",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1214671608686321704": {
+        "userId": "1214671608686321704",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1009449791111045242": {
+        "userId": "1009449791111045242",
+        "activeDaysStreak": 5,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5",
+          "voice_600",
+          "level_15"
+        ],
+        "recognitions": [
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1797036566564
+          },
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1797035306307
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796835328494
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796834428343
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796487315223
+          }
+        ]
+      },
+      "778835897038667777": {
+        "userId": "778835897038667777",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-07",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796488134761
+          }
+        ]
+      },
+      "1233577462823387257": {
+        "userId": "1233577462823387257",
+        "activeDaysStreak": 3,
+        "bestStreak": 4,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1797006739236
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796704004099
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796495534208
+          }
+        ]
+      },
+      "1328479949148913716": {
+        "userId": "1328479949148913716",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1797122880835
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1797121980754
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796495666871
+          }
+        ]
+      },
+      "1086895630535884862": {
+        "userId": "1086895630535884862",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-06",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796596203610
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796512495184
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796508054731
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796495827038
+          }
+        ]
+      },
+      "1560465105219625110": {
+        "userId": "1560465105219625110",
+        "activeDaysStreak": 4,
+        "bestStreak": 4,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796497199251
+          }
+        ]
+      },
+      "1540824428215144479": {
+        "userId": "1540824428215144479",
+        "activeDaysStreak": 5,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796696034892
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796695134684
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796641015264
+          }
+        ]
+      },
+      "962511940343726111": {
+        "userId": "962511940343726111",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-06",
+        "unlockedAchievements": [
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796698765556
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796697745276
+          }
+        ]
+      },
+      "1481106259062034445": {
+        "userId": "1481106259062034445",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796691428889
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796690768774
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796655909322
+          }
+        ]
+      },
+      "1539809989395349535": {
+        "userId": "1539809989395349535",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-05",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "496701049495879682": {
+        "userId": "496701049495879682",
+        "activeDaysStreak": 7,
+        "bestStreak": 7,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "chatter_100",
+          "level_15",
+          "streak_7",
+          "voice_600"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_600",
+            "name": "Voz de la Galaxia",
+            "unlockedAt": 1797139534208
+          },
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1797117912570
+          },
+          {
+            "id": "level_15",
+            "name": "Navegante de Nebulosa",
+            "unlockedAt": 1796996820937
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796734730601
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796721107271
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796687967641
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796564598490
+          }
+        ]
+      },
+      "763187520572882964": {
+        "userId": "763187520572882964",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796746482295
+          }
+        ]
+      },
+      "1432865649012506780": {
+        "userId": "1432865649012506780",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1163110485915344936": {
+        "userId": "1163110485915344936",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-06",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796592680564
+          }
+        ]
+      },
+      "773985054389043221": {
+        "userId": "773985054389043221",
+        "activeDaysStreak": 5,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796851912287
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796814345727
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796595824106
+          }
+        ]
+      },
+      "1284164490367074334": {
+        "userId": "1284164490367074334",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-06",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796604881550
+          }
+        ]
+      },
+      "1516562148334239967": {
+        "userId": "1516562148334239967",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796607585727
+          }
+        ]
+      },
+      "1319141954142998528": {
+        "userId": "1319141954142998528",
+        "activeDaysStreak": 2,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "chatter_100"
+        ],
+        "recognitions": [
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1797092996751
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1797014055753
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796664178927
+          }
+        ]
+      },
+      "699403295613124671": {
+        "userId": "699403295613124671",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796686895463
+          }
+        ]
+      },
+      "691402382411694082": {
+        "userId": "691402382411694082",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796690460315
+          }
+        ]
+      },
+      "992089224897630319": {
+        "userId": "992089224897630319",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-07",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796694750497
+          }
+        ]
+      },
+      "714935419674034187": {
+        "userId": "714935419674034187",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796703651728
+          }
+        ]
+      },
+      "843274814994120734": {
+        "userId": "843274814994120734",
+        "activeDaysStreak": 7,
+        "bestStreak": 7,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60",
+          "chatter_100",
+          "streak_7"
+        ],
+        "recognitions": [
+          {
+            "id": "streak_7",
+            "name": "Constancia Estelar",
+            "unlockedAt": 1797138059256
+          },
+          {
+            "id": "chatter_100",
+            "name": "Cronista Estelar",
+            "unlockedAt": 1796920742418
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796756691151
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796748904666
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796703673757
+          }
+        ]
+      },
+      "1570232055244128338": {
+        "userId": "1570232055244128338",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1182875487807209552": {
+        "userId": "1182875487807209552",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1489505574746853487": {
+        "userId": "1489505574746853487",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796743539247
+          }
+        ]
+      },
+      "990643928283897876": {
+        "userId": "990643928283897876",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796745098834
+          }
+        ]
+      },
+      "765420613228691486": {
+        "userId": "765420613228691486",
+        "activeDaysStreak": 1,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796752189691
+          }
+        ]
+      },
+      "609203232929087687": {
+        "userId": "609203232929087687",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796753828767
+          }
+        ]
+      },
+      "416391697090740225": {
+        "userId": "416391697090740225",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796764972705
+          }
+        ]
+      },
+      "810662201941033010": {
+        "userId": "810662201941033010",
+        "activeDaysStreak": 6,
+        "bestStreak": 6,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796767086787
+          }
+        ]
+      },
+      "578334344087732236": {
+        "userId": "578334344087732236",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796770914451
+          }
+        ]
+      },
+      "1030149464377262262": {
+        "userId": "1030149464377262262",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1797038885712
+          }
+        ]
+      },
+      "1004744480773115924": {
+        "userId": "1004744480773115924",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796776559567
+          }
+        ]
+      },
+      "1388650722064601249": {
+        "userId": "1388650722064601249",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796778617998
+          }
+        ]
+      },
+      "1493446503413321749": {
+        "userId": "1493446503413321749",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796783057553
+          }
+        ]
+      },
+      "1039419292275454022": {
+        "userId": "1039419292275454022",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-08",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796783059790
+          }
+        ]
+      },
+      "1460469056497782795": {
+        "userId": "1460469056497782795",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796783196250
+          }
+        ]
+      },
+      "977679306933272637": {
+        "userId": "977679306933272637",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796847586366
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796846806290
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796789789479
+          }
+        ]
+      },
+      "752610686474911857": {
+        "userId": "752610686474911857",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796797113128
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796796332908
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796792836999
+          }
+        ]
+      },
+      "1386609099151507477": {
+        "userId": "1386609099151507477",
+        "activeDaysStreak": 5,
+        "bestStreak": 5,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796999108909
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796832046324
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796797186377
+          }
+        ]
+      },
+      "695563859024543785": {
+        "userId": "695563859024543785",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796812885043
+          }
+        ]
+      },
+      "889976771158626344": {
+        "userId": "889976771158626344",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796827437697
+          }
+        ]
+      },
+      "674331581095346219": {
+        "userId": "674331581095346219",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796827763351
+          }
+        ]
+      },
+      "602596963707387984": {
+        "userId": "602596963707387984",
+        "activeDaysStreak": 3,
+        "bestStreak": 3,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796835433509
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796834533361
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796830927435
+          }
+        ]
+      },
+      "898696920791396373": {
+        "userId": "898696920791396373",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "voice_60",
+          "first_signal",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1797030565351
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796855720414
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796836498692
+          }
+        ]
+      },
+      "751181721059328161": {
+        "userId": "751181721059328161",
+        "activeDaysStreak": 4,
+        "bestStreak": 4,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796839459980
+          }
+        ]
+      },
+      "1438768237025300592": {
+        "userId": "1438768237025300592",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796845498255
+          }
+        ]
+      },
+      "896617921135136780": {
+        "userId": "896617921135136780",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796960803902
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796960683874
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796851323561
+          }
+        ]
+      },
+      "884851548914589716": {
+        "userId": "884851548914589716",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796855123132
+          }
+        ]
+      },
+      "1540127925884682240": {
+        "userId": "1540127925884682240",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796855148498
+          }
+        ]
+      },
+      "1381808796799602831": {
+        "userId": "1381808796799602831",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796855417516
+          }
+        ]
+      },
+      "1346908727151956020": {
+        "userId": "1346908727151956020",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1215750947981099008": {
+        "userId": "1215750947981099008",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796861193716
+          }
+        ]
+      },
+      "1401242983411744828": {
+        "userId": "1401242983411744828",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796863296927
+          }
+        ]
+      },
+      "759915979492294656": {
+        "userId": "759915979492294656",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796866069519
+          }
+        ]
+      },
+      "752281616998727812": {
+        "userId": "752281616998727812",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796867892055
+          }
+        ]
+      },
+      "751670495237243011": {
+        "userId": "751670495237243011",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-09",
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1314738248542720130": {
+        "userId": "1314738248542720130",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "737808815453634605": {
+        "userId": "737808815453634605",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796885709535
+          }
+        ]
+      },
+      "1318253114817777814": {
+        "userId": "1318253114817777814",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796905825865
+          }
+        ]
+      },
+      "1271645531348664353": {
+        "userId": "1271645531348664353",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796906072689
+          }
+        ]
+      },
+      "1226708394438819912": {
+        "userId": "1226708394438819912",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796910775000
+          }
+        ]
+      },
+      "451115694126530571": {
+        "userId": "451115694126530571",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796914700034
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796913139699
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796911055243
+          }
+        ]
+      },
+      "746517327670935613": {
+        "userId": "746517327670935613",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796979303086
+          }
+        ]
+      },
+      "1378954112724369600": {
+        "userId": "1378954112724369600",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796924909734
+          }
+        ]
+      },
+      "1002348743242293323": {
+        "userId": "1002348743242293323",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796925074692
+          }
+        ]
+      },
+      "1489378024775356466": {
+        "userId": "1489378024775356466",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1056683253483962449": {
+        "userId": "1056683253483962449",
+        "activeDaysStreak": 2,
+        "bestStreak": 2,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal",
+          "level_5",
+          "voice_60"
+        ],
+        "recognitions": [
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796932876749
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796932516708
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796929463656
+          }
+        ]
+      },
+      "473630430063755274": {
+        "userId": "473630430063755274",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal",
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796934327744
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796934136933
+          },
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796932396698
+          }
+        ]
+      },
+      "1580628793725423740": {
+        "userId": "1580628793725423740",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "voice_60",
+          "level_5",
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1797038346127
+          },
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1796934567775
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1796934267737
+          }
+        ]
+      },
+      "741654734800158845": {
+        "userId": "741654734800158845",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796937348395
+          }
+        ]
+      },
+      "1380680888865783818": {
+        "userId": "1380680888865783818",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1529989640965324820": {
+        "userId": "1529989640965324820",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796937698504
+          }
+        ]
+      },
+      "382712498421497876": {
+        "userId": "382712498421497876",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "651213034349395968": {
+        "userId": "651213034349395968",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796942857018
+          }
+        ]
+      },
+      "788095025359093770": {
+        "userId": "788095025359093770",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-10",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796960243249
+          }
+        ]
+      },
+      "841790175663489146": {
+        "userId": "841790175663489146",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "1496230549839155221": {
+        "userId": "1496230549839155221",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796982427262
+          }
+        ]
+      },
+      "511442158423769088": {
+        "userId": "511442158423769088",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "651122471474561037": {
+        "userId": "651122471474561037",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1796992354816
+          }
+        ]
+      },
+      "781960554142629950": {
+        "userId": "781960554142629950",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1797006242455
+          }
+        ]
+      },
+      "1287579908297723954": {
+        "userId": "1287579908297723954",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1797010224925
+          }
+        ]
+      },
+      "1362554031817359613": {
+        "userId": "1362554031817359613",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "304809021351657484": {
+        "userId": "304809021351657484",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [
+          "voice_60",
+          "level_5"
+        ],
+        "recognitions": [
+          {
+            "id": "level_5",
+            "name": "Despegue Cósmico",
+            "unlockedAt": 1797041802562
+          },
+          {
+            "id": "voice_60",
+            "name": "Frecuencia Orbital",
+            "unlockedAt": 1797040782320
+          }
+        ]
+      },
+      "1495632222622060674": {
+        "userId": "1495632222622060674",
+        "activeDaysStreak": 0,
+        "bestStreak": 0,
+        "lastActiveDate": null,
+        "unlockedAchievements": [],
+        "recognitions": []
+      },
+      "363141257243131905": {
+        "userId": "363141257243131905",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-11",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1797048397767
+          }
+        ]
+      },
+      "1490000360587132928": {
+        "userId": "1490000360587132928",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-12",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1797119990155
+          }
+        ]
+      },
+      "1313337007942012980": {
+        "userId": "1313337007942012980",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1797149378011
+          }
+        ]
+      },
+      "736825898812309564": {
+        "userId": "736825898812309564",
+        "activeDaysStreak": 1,
+        "bestStreak": 1,
+        "lastActiveDate": "2026-12-13",
+        "unlockedAchievements": [
+          "first_signal"
+        ],
+        "recognitions": [
+          {
+            "id": "first_signal",
+            "name": "Primera Señal",
+            "unlockedAt": 1797152205997
+          }
+        ]
+      }
+    }
+  }
+}

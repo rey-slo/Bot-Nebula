@@ -1,0 +1,55 @@
+{
+  "guilds": {
+    "1436570753083510948": {},
+    "1577587173664886845": {
+      "torneo plato": {
+        "key": "torneo plato",
+        "name": "Torneo plato",
+        "guildId": "1577587173664886845",
+        "channelId": "1577589621372493845",
+        "intervalMs": 10800000,
+        "intervalLabel": "3 horas",
+        "enabled": true,
+        "nextRunAt": 1797197667172,
+        "lastRunAt": 1797186867172,
+        "runCount": 1,
+        "embedData": {
+          "title": "🎄 **¡SE ACERCA PLATO NAVIDEÑO 2026!** 🎮",
+          "description": "¡Llega una nueva edición de nuestro torneo navideño de Plato! Demuestra tus habilidades, compite y lucha por uno de los tres premios disponibles.\n\n📅 **Fecha:** 19 de diciembre de 2026.\n\n🏆 **PREMIOS:**\n🥇 Primer lugar: 1 Nitro Boost + 1.000 monedas.\n🥈 Segundo lugar: Decoración de perfil (4,99 USD) + 500 monedas.\n🥉 Último lugar: 500 monedas.\n\n🎮 **JUEGOS:** Pool, UNO, Bolos, Brawl Bots, Mini Golf, Soccer y Bounce (todos 1 vs. 1).\n\n📌 **REQUISITOS:** Estar verificado y contar con la etiqueta del servidor. Se podrán aceptar participantes adicionales al inicio del evento con autorización de los organizadores.\n\n⚠️ **IMPORTANTE:** Se exige respeto, juego limpio e igualdad. No se tolerarán faltas de respeto ni comportamientos antideportivos.\n\n🎯 **¿QUIERES PARTICIPAR?** Reacciona con <:Plato:1577728933443539055> en <#1577589641479987391>\n\n¡No te quedes fuera de esta edición navideña de Plato en Nébula Eterna! 🎅✨",
+          "color": 15022389,
+          "image": null,
+          "thumbnail": null,
+          "footer": "Nébula Eterna • Anuncio Programado",
+          "footerIcon": "https://cdn.discordapp.com/icons/1577587173664886845/8d196ad687fc55fbe0eb280afc44e609.webp",
+          "timestamp": true
+        },
+        "createdBy": "1200856869716115569",
+        "createdAt": 1797186867172
+      },
+      "notifaciones y canales": {
+        "key": "notifaciones y canales",
+        "name": "Notifaciones y canales",
+        "guildId": "1577587173664886845",
+        "channelId": "1577589621372493845",
+        "intervalMs": 14400000,
+        "intervalLabel": "4 horas",
+        "enabled": true,
+        "nextRunAt": 1797201658055,
+        "lastRunAt": 1797187258055,
+        "runCount": 1,
+        "embedData": {
+          "title": "**¡PERSONALIZA TUS NOTIFICACIONES!**",
+          "description": "Dirígete a <id:customize> y selecciona las notificaciones que deseas recibir sobre sorteos, eventos, Mudae y otras actividades de nuestra comunidad. También puedes explorar y elegir los canales y roles que más te interesen. **¡Configura tus preferencias y mantente al tanto de lo que ocurre en Nébula Eterna!**",
+          "color": 3447003,
+          "image": null,
+          "thumbnail": null,
+          "footer": "Nébula Eterna • Anuncio Programado",
+          "footerIcon": "https://cdn.discordapp.com/icons/1577587173664886845/8d196ad687fc55fbe0eb280afc44e609.webp",
+          "timestamp": true
+        },
+        "createdBy": "1200856869716115569",
+        "createdAt": 1797187258055
+      }
+    }
+  }
+}

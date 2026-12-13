@@ -1,0 +1,98 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "automod": {
+        "enabled": false,
+        "blockInvites": true,
+        "blockLinks": false,
+        "allowedDomains": [
+          "youtube.com",
+          "youtu.be",
+          "tenor.com",
+          "giphy.com"
+        ],
+        "maxMentions": 5,
+        "antiFlood": true,
+        "floodMaxMessages": 10,
+        "floodWindowSeconds": 10,
+        "blockedWords": [],
+        "timeoutSeconds": 30,
+        "exemptRoles": [
+          "1557587780270293002"
+        ],
+        "exemptChannels": []
+      },
+      "antiraid": {
+        "enabled": true,
+        "maxJoins": 7,
+        "windowSeconds": 10,
+        "minAccountAgeDays": 0,
+        "action": "kick",
+        "alertChannelId": "1557225018675437651",
+        "lockChannelIds": [
+          "1459262897967599869"
+        ]
+      }
+    },
+    "1560490268409598072": {
+      "automod": {
+        "enabled": false,
+        "blockInvites": true,
+        "blockLinks": false,
+        "allowedDomains": [
+          "youtube.com",
+          "youtu.be",
+          "tenor.com",
+          "giphy.com"
+        ],
+        "maxMentions": 5,
+        "antiFlood": false,
+        "floodMaxMessages": 6,
+        "floodWindowSeconds": 5,
+        "blockedWords": [],
+        "timeoutSeconds": 300,
+        "exemptRoles": [],
+        "exemptChannels": []
+      },
+      "antiraid": {
+        "enabled": false,
+        "maxJoins": 6,
+        "windowSeconds": 12,
+        "minAccountAgeDays": 0,
+        "action": "alert_lock",
+        "alertChannelId": null,
+        "lockChannelIds": []
+      }
+    },
+    "1577587173664886845": {
+      "automod": {
+        "enabled": false,
+        "blockInvites": true,
+        "blockLinks": false,
+        "allowedDomains": [
+          "youtube.com",
+          "youtu.be",
+          "tenor.com",
+          "giphy.com"
+        ],
+        "maxMentions": 5,
+        "antiFlood": true,
+        "floodMaxMessages": 6,
+        "floodWindowSeconds": 5,
+        "blockedWords": [],
+        "timeoutSeconds": 300,
+        "exemptRoles": [],
+        "exemptChannels": []
+      },
+      "antiraid": {
+        "enabled": false,
+        "maxJoins": 6,
+        "windowSeconds": 12,
+        "minAccountAgeDays": 0,
+        "action": "alert_lock",
+        "alertChannelId": null,
+        "lockChannelIds": []
+      }
+    }
+  }
+}

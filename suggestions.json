@@ -1,0 +1,297 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "config": {
+        "channelId": "1576352881525919877",
+        "threadEnabled": true,
+        "xpRewardOnApprove": 0
+      },
+      "nextId": 11,
+      "items": {
+        "1": {
+          "id": 1,
+          "guildId": "1436570753083510948",
+          "channelId": "1575185324953575544",
+          "messageId": "1576080181469253743",
+          "threadId": null,
+          "authorId": "1200856869716115569",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1200856869716115569/48c898e54ff1607e5ca99cafd59f66bc.webp?size=256",
+          "text": "Hola todo bien ?",
+          "status": "pending",
+          "upvoters": [],
+          "downvoters": [
+            "1200856869716115569"
+          ],
+          "staffReason": null,
+          "resolvedBy": null,
+          "xpGranted": false,
+          "createdAt": 1795837197292
+        },
+        "2": {
+          "id": 2,
+          "guildId": "1436570753083510948",
+          "channelId": "1576352881525919877",
+          "messageId": "1576353917430796409",
+          "threadId": "1576353917430796409",
+          "authorId": "1200856869716115569",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1200856869716115569/48c898e54ff1607e5ca99cafd59f66bc.webp?size=256",
+          "text": "Seria bueno añadir carrreras",
+          "status": "implemented",
+          "upvoters": [],
+          "downvoters": [],
+          "staffReason": "No se",
+          "resolvedBy": "1200856869716115569",
+          "xpGranted": false,
+          "createdAt": 1795902461033,
+          "resolvedAt": 1795903220577
+        },
+        "3": {
+          "id": 3,
+          "guildId": "1436570753083510948",
+          "channelId": "1576352881525919877",
+          "messageId": "1576354393828368576",
+          "threadId": "1576354393828368576",
+          "authorId": "1489378024775356466",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1489378024775356466/7d7dd06042a63738e1366a4db898a498.webp?size=256",
+          "text": "Hola quiero jugar siempre",
+          "status": "rejected",
+          "upvoters": [],
+          "downvoters": [],
+          "staffReason": "# ROLES STAFF NEBULA \n## I. @Señor del Cosmo  \n**La máxima autoridad absoluta de Nébula Nexus.**\n- Dirigir y supervisar todo el servidor.\n- Gestionar el staff y tomar las decisiones definitivas.",
+          "resolvedBy": "1200856869716115569",
+          "xpGranted": false,
+          "createdAt": 1795902574566,
+          "resolvedAt": 1795903193260
+        },
+        "4": {
+          "id": 4,
+          "guildId": "1436570753083510948",
+          "channelId": "1576352881525919877",
+          "messageId": "1576356543782330719",
+          "threadId": "1576356543782330719",
+          "authorId": "1489378024775356466",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1489378024775356466/7d7dd06042a63738e1366a4db898a498.webp?size=256",
+          "text": "Hola como estan",
+          "status": "approved",
+          "upvoters": [],
+          "downvoters": [],
+          "staffReason": "No me parece bien",
+          "resolvedBy": "1200856869716115569",
+          "xpGranted": false,
+          "createdAt": 1795903087164,
+          "resolvedAt": 1795903121241
+        },
+        "5": {
+          "id": 5,
+          "guildId": "1436570753083510948",
+          "channelId": "1576352881525919877",
+          "messageId": "1576360094487158946",
+          "threadId": "1576360094487158946",
+          "authorId": "1200856869716115569",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1200856869716115569/48c898e54ff1607e5ca99cafd59f66bc.webp?size=256",
+          "text": "Este es el comienzo de sus sugerencias. <:checkAUE:1259300351308337152>",
+          "status": "pending",
+          "upvoters": [],
+          "downvoters": [],
+          "staffReason": null,
+          "resolvedBy": null,
+          "xpGranted": false,
+          "createdAt": 1795903933773
+        },
+        "6": {
+          "id": 6,
+          "guildId": "1436570753083510948",
+          "channelId": "1576352881525919877",
+          "messageId": "1576360203421487225",
+          "threadId": "1576360203421487225",
+          "authorId": "1200856869716115569",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1200856869716115569/48c898e54ff1607e5ca99cafd59f66bc.webp?size=256",
+          "text": "Este es el comienzo de las sugerencias.",
+          "status": "implemented",
+          "upvoters": [
+            "889563681715781652",
+            "1200856869716115569"
+          ],
+          "downvoters": [],
+          "staffReason": "Ya se agrego.",
+          "resolvedBy": "1200856869716115569",
+          "xpGranted": false,
+          "createdAt": 1795903959698,
+          "resolvedAt": 1795904442914
+        },
+        "7": {
+          "id": 7,
+          "guildId": "1436570753083510948",
+          "channelId": "1576352881525919877",
+          "messageId": "1576440559592149243",
+          "threadId": "1576440559592149243",
+          "authorId": "1563512704025764012",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1563512704025764012/eb3afa0287d7797bd46c5fd08b7635d3.webp?size=256",
+          "text": "que se vea la idea implementada para saber en concreto como fue la idea la persona (nose si lo tienen ya que aparece que rey dió una idea pero nose cuál es y a uno le gusta el chisme completo)",
+          "status": "implemented",
+          "upvoters": [],
+          "downvoters": [],
+          "staffReason": "Muy buenos días, si claro la idea era crear el sistema de sugerencias.",
+          "resolvedBy": "1200856869716115569",
+          "xpGranted": false,
+          "createdAt": 1795923118096,
+          "resolvedAt": 1795952079501
+        },
+        "8": {
+          "id": 8,
+          "guildId": "1436570753083510948",
+          "channelId": "1576352881525919877",
+          "messageId": "1577105417249751051",
+          "threadId": "1577105417249751051",
+          "authorId": "1563512704025764012",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1563512704025764012/eb3afa0287d7797bd46c5fd08b7635d3.webp?size=256",
+          "text": "que en la sala en la parte de temática diga chisme también 🥹",
+          "status": "approved",
+          "upvoters": [
+            "1563512704025764012",
+            "1067602774608576613",
+            "1200856869716115569",
+            "751647293517856788",
+            "1026983619794845816"
+          ],
+          "downvoters": [
+            "1393506171431813240"
+          ],
+          "staffReason": "Muchas garcias por la sugerencia pronto sera añadida esta opcion.",
+          "resolvedBy": "1200856869716115569",
+          "xpGranted": false,
+          "createdAt": 1796081632537,
+          "resolvedAt": 1796161712592
+        },
+        "9": {
+          "id": 9,
+          "guildId": "1436570753083510948",
+          "channelId": "1576352881525919877",
+          "messageId": "1577475224125841489",
+          "threadId": "1577475224125841489",
+          "authorId": "1067602774608576613",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1067602774608576613/a83e81ff36926706599cbcd4d5393051.webp?size=256",
+          "text": "Me gustaría que los roles otorguen dinero en el casino del servidor usando el comando +collect (roles como LUNA, Exclusive, Exclusive x2).",
+          "status": "pending",
+          "upvoters": [
+            "1377142488237735956",
+            "1067602774608576613",
+            "1183154339569729670",
+            "1200856869716115569",
+            "751647293517856788",
+            "1563512704025764012",
+            "1448806341404524724",
+            "753624848596729977"
+          ],
+          "downvoters": [
+            "1362240243549339690"
+          ],
+          "staffReason": null,
+          "resolvedBy": null,
+          "xpGranted": false,
+          "createdAt": 1796169801278
+        },
+        "10": {
+          "id": 10,
+          "guildId": "1436570753083510948",
+          "channelId": "1576352881525919877",
+          "messageId": "1578098533989482570",
+          "threadId": "1578098533989482570",
+          "authorId": "1067602774608576613",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1067602774608576613/a83e81ff36926706599cbcd4d5393051.webp?size=256",
+          "text": "Que existan roles de países y/o edad que funcionen",
+          "status": "pending",
+          "upvoters": [
+            "1379285679275507773",
+            "1067602774608576613",
+            "753624848596729977"
+          ],
+          "downvoters": [
+            "1438391540681805967",
+            "1362240243549339690"
+          ],
+          "staffReason": null,
+          "resolvedBy": null,
+          "xpGranted": false,
+          "createdAt": 1796318409937
+        }
+      }
+    },
+    "1577587173664886845": {
+      "config": {
+        "channelId": "1577589726381080637",
+        "threadEnabled": true,
+        "xpRewardOnApprove": 0
+      },
+      "nextId": 4,
+      "items": {
+        "1": {
+          "id": 1,
+          "guildId": "1577587173664886845",
+          "channelId": "1577589726381080637",
+          "messageId": "1577823907967410197",
+          "threadId": "1577823907967410197",
+          "authorId": "1489378024775356466",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1489378024775356466/7d7dd06042a63738e1366a4db898a498.webp?size=256",
+          "text": "Prueba 1 que tal",
+          "status": "rejected",
+          "upvoters": [],
+          "downvoters": [],
+          "staffReason": "Revisado desde el Panel Web",
+          "resolvedBy": "1575182806848503889",
+          "xpGranted": false,
+          "createdAt": 1796252934044,
+          "resolvedAt": 1796751561977
+        },
+        "2": {
+          "id": 2,
+          "guildId": "1577587173664886845",
+          "channelId": "1577589726381080637",
+          "messageId": "1580237053810053341",
+          "threadId": "1580237053810053341",
+          "authorId": "754543849711337543",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/754543849711337543/6f38d55198c6d680c14c707c818de882.webp?size=256",
+          "text": "sugiero que añadan un sticker de hello kitty tomando café, está muy cute lo prometo <a:kitty:1341607950376243210>",
+          "status": "approved",
+          "upvoters": [
+            "1200856869716115569",
+            "1379285679275507773",
+            "1438391540681805967"
+          ],
+          "downvoters": [],
+          "staffReason": "Muy bonito el Sticker",
+          "resolvedBy": "1575182806848503889",
+          "xpGranted": false,
+          "createdAt": 1796828272821,
+          "resolvedAt": 1796845120601
+        },
+        "3": {
+          "id": 3,
+          "guildId": "1577587173664886845",
+          "channelId": "1577589726381080637",
+          "messageId": "1580625898762280962",
+          "threadId": "1580625898762280962",
+          "authorId": "1200856869716115569",
+          "authorAvatar": "https://cdn.discordapp.com/avatars/1200856869716115569/48c898e54ff1607e5ca99cafd59f66bc.webp?size=256",
+          "text": "Se acepta ?",
+          "status": "pending",
+          "upvoters": [],
+          "downvoters": [],
+          "staffReason": null,
+          "resolvedBy": null,
+          "xpGranted": false,
+          "createdAt": 1796920980649
+        }
+      }
+    },
+    "1560490268409598072": {
+      "config": {
+        "channelId": null,
+        "threadEnabled": true,
+        "xpRewardOnApprove": 100
+      },
+      "nextId": 1,
+      "items": {}
+    }
+  }
+}

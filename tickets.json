@@ -1,0 +1,154 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "config": {
+        "categoryId": "1555690976360538173",
+        "logsChannelId": "1557918504185757777",
+        "supportRoleIds": [
+          "1555690180445343764"
+        ],
+        "modPermissions": {
+          "roles": {
+            "1555690180445343764": {
+              "accessTickets": true,
+              "claim": true,
+              "close": true,
+              "manageMembers": true,
+              "managePanels": false
+            }
+          },
+          "users": {}
+        },
+        "maxOpenPerUser": 4,
+        "panelTitle": "Soporte Nébula",
+        "panelDescription": "<a:aagurawave:1557531990507524117> **Para generar un ticket, selecciona la categoría que mejor se adapte a tu solicitud.**\n\n<:emoji_soporte_512:1571615186480267455> **Soporte:** Para resolver dudas, consultas o problemas generales relacionados con el servidor.\n\n<:emoji_beneficios_512:1571610993044365403> **Beneficios:** Para consultas sobre beneficios, recompensas o ventajas de los rangos y roles del servidor.\n\n<:emoji_reportes_512:1571615255224913950> **Reportes:** Para reportar a usuarios o miembros del Staff que incumplan las normas del servidor. Recuerda aportar pruebas para facilitar la revisión del caso.\n\n<:emoji_postulaciones_512:1571615191433486509> **Postulaciones:** Para solicitar un puesto dentro del Staff o postularte a otras oportunidades disponibles en el servidor. Asegúrate de cumplir los requisitos establecidos.\n\n<:staffroleicon:1557780929504743448> **Importante:** Selecciona la categoría adecuada y proporciona toda la información necesaria para que el equipo pueda atender tu solicitud correctamente."
+      },
+      "nextTicketNumber": 45,
+      "categories": {
+        "soporte": {
+          "key": "soporte",
+          "label": "Soporte",
+          "emoji": "<:emoji_soporte_512:1571615186480267455>",
+          "description": "Dudas y problemas generales.",
+          "welcomeMessage": "# <:emoji_soporte_512:1571615186480267455> CENTRO DE SOPORTE\n\n¡Hola, {user}! Bienvenido al centro de soporte de **Nébula Eterna**.\n\n¿Tienes alguna duda, consulta o problema relacionado con el servidor? ¡Estamos aquí para ayudarte!\n\n**✦ ¿Cómo podemos ayudarte?**\nExplica detalladamente tu situación y proporciona toda la información necesaria para que nuestro equipo pueda atenderte de la mejor manera.\n\nNuestro equipo revisará tu solicitud y te responderá lo antes posible.\n\n**¡Tu experiencia en Nébula Eterna es nuestra prioridad!**",
+          "roleId": "1555690180445343764"
+        },
+        "beneficios": {
+          "key": "beneficios",
+          "label": "Beneficios",
+          "emoji": "<:emoji_beneficios_512:1571610993044365403>",
+          "description": "Consultas sobre rangos y recompensas.",
+          "welcomeMessage": "# <:emoji_beneficios_512:1571610993044365403> CENTRO DE BENEFICIOS\n\n¡Hola, {user}! Bienvenido al centro de beneficios de **Nébula Eterna**.\n\n¿Tienes alguna consulta sobre las recompensas, ventajas o beneficios correspondientes a tus rangos y roles dentro del servidor? ¡Estamos aquí para orientarte!\n\n**✦ ¿Qué beneficio deseas consultar?**\nExplica detalladamente tu consulta e indica el rango, rol o beneficio relacionado con tu solicitud para que nuestro equipo pueda ayudarte.\n\nNuestro equipo revisará tu caso y te proporcionará toda la información necesaria.\n\n**¡Queremos que disfrutes al máximo de cada uno de tus beneficios!**",
+          "roleId": "1555690180445343764"
+        },
+        "reportes": {
+          "key": "reportes",
+          "label": "Reportes",
+          "emoji": "<:emoji_reportes_512:1571615255224913950>",
+          "description": "Denuncias sobre usuarios o Staff. Adjunta pruebas.",
+          "welcomeMessage": "# <:emoji_reportes_512:1571615255224913950> CENTRO DE REPORTES\n\n¡Hola, {user}! Bienvenido al centro de reportes de **Nébula Eterna**.\n\n¿Has presenciado alguna infracción de las normas o algún comportamiento inadecuado por parte de un usuario o miembro del Staff? Este es el espacio indicado para informarlo.\n\n**✦ ¿Qué sucedió?**\nDescribe detalladamente los hechos, identifica al usuario involucrado y adjunta todas las pruebas disponibles, como capturas de pantalla o grabaciones.\n\nNuestro equipo analizará cuidadosamente la situación y tomará las medidas correspondientes.\n\n**¡Tu colaboración es fundamental para mantener una comunidad segura y agradable!**",
+          "roleId": "1555690180445343764"
+        },
+        "postulaciones": {
+          "key": "postulaciones",
+          "label": "Postulaciones",
+          "emoji": "<:emoji_postulaciones_512:1571615191433486509>",
+          "description": "Solicitudes para ingresar al Staff.",
+          "welcomeMessage": "# <:emoji_postulaciones_512:1571615191433486509> CENTRO DE POSTULACIONES\n\n¡Hola, {user}! Bienvenido al centro de postulaciones de **Nébula Eterna**.\n\n¿Te gustaría formar parte de nuestro equipo Staff o participar en alguna de las oportunidades disponibles dentro de nuestra comunidad? ¡Nos alegra conocer tu interés!\n\n**✦ ¡Queremos conocerte!**\nCuéntanos sobre ti, tus habilidades, experiencia y las razones por las que deseas formar parte de nuestro equipo.\n\nRecuerda revisar los requisitos establecidos y presentar tu solicitud con responsabilidad, sinceridad y compromiso.\n\nNuestro equipo evaluará tu postulación y se pondrá en contacto contigo cuando corresponda.\n\n**¡El próximo integrante de nuestro equipo podrías ser tú!**",
+          "roleId": "1555690180445343764"
+        }
+      },
+      "activeTickets": {}
+    },
+    "1560490268409598072": {
+      "config": {
+        "categoryId": "1575688310628819046",
+        "logsChannelId": "1569763285861933089",
+        "transcriptBaseUrl": null,
+        "supportRoleIds": [
+          "1569754075635912716"
+        ],
+        "modPermissions": {
+          "roles": {},
+          "users": {}
+        },
+        "maxOpenPerUser": 1,
+        "panelTitle": "Soporte oficial sobre el Bot",
+        "panelDescription": "# <:AdminRoleIcon:1556381560314396672> SOPORTE OFICIAL | NÉBULA\n\n¿Necesitas ayuda con **Nébula Oficial**? ¿Encontraste algún error o tienes alguna sugerencia para mejorar el bot?\n\n¡Este es el lugar indicado! Nuestro equipo está disponible para atender tus consultas, revisar inconvenientes y ayudarte con cualquier problema relacionado con el funcionamiento del bot.\n\n**✦ Abre un ticket y cuéntanos qué necesitas.**\n\nTu opinión, tus reportes y tus sugerencias son fundamentales para seguir llevando Nébula Oficial al siguiente nivel.\n\n**NÉBULA OFICIAL**\n*Evolucionando junto a nuestra comunidad.*"
+      },
+      "nextTicketNumber": 2,
+      "categories": {
+        "soporte": {
+          "key": "soporte",
+          "label": "Soporte General",
+          "emoji": null,
+          "description": "Consultas sobre el funcionamiento del Bot",
+          "welcomeMessage": "Hola {user}, gracias por contactar al equipo de soporte de **Nébula Eterna**.\n\nNuestro equipo revisará tu consulta en breve.",
+          "roleId": null
+        }
+      },
+      "activeTickets": {}
+    },
+    "1577587173664886845": {
+      "config": {
+        "categoryId": "1577589595699150960",
+        "logsChannelId": "1577589668902338591",
+        "transcriptBaseUrl": "https://ujk6gja3fg.apps.bot-hosting.cloud",
+        "supportRoleIds": [
+          "1577589483853975594"
+        ],
+        "modPermissions": {
+          "roles": {
+            "1577589483853975594": {
+              "accessTickets": true,
+              "claim": true,
+              "close": true,
+              "manageMembers": true,
+              "managePanels": false
+            }
+          },
+          "users": {}
+        },
+        "maxOpenPerUser": 4,
+        "panelTitle": "Soporte Nébula <:admin:1578497827397697596>",
+        "panelDescription": "<:tickett:1578497847236497468> Para generar un ticket, selecciona la categoría que mejor se adapte a tu solicitud.\n\n<:emoji_soporte_512:1577736668797079557> Soporte: Para resolver dudas, consultas o problemas generales relacionados con el servidor.\n\n <:emoji_beneficios_512:1577736644562522232> Beneficios: Para consultas sobre beneficios, recompensas o ventajas de los rangos y roles del servidor.\n\n <:emoji_reportes_512:1577736661016518697> Reportes: Para reportar a usuarios o miembros del Staff que incumplan las normas del servidor. Recuerda aportar pruebas para facilitar la revisión del caso.\n\n <:emoji_postulaciones_512:1577736652984553685> Postulaciones: Para solicitar un puesto dentro del Staff o postularte a otras oportunidades disponibles en el servidor. Asegúrate de cumplir los requisitos establecidos.\n\n<:important:1578525182765572178>  Importante: Selecciona la categoría adecuada y proporciona toda la información necesaria para que el equipo pueda atender tu solicitud correctamente."
+      },
+      "nextTicketNumber": 33,
+      "categories": {
+        "soporte": {
+          "key": "soporte",
+          "label": "Soporte",
+          "emoji": "<:emoji_soporte_512:1577736668797079557>",
+          "description": "Dudas y problemas generales.",
+          "welcomeMessage": "# <:emoji_soporte_512:1577736668797079557>  CENTRO DE SOPORTE\n\n¡Hola, {user}! Bienvenido al centro de soporte de **Nébula Eterna**.\n\n¿Tienes alguna duda, consulta o problema relacionado con el servidor? ¡Estamos aquí para ayudarte!\n\n**✦ ¿Cómo podemos ayudarte?**\nExplica detalladamente tu situación y proporciona toda la información necesaria para que nuestro equipo pueda atenderte de la mejor manera.\n\nNuestro equipo revisará tu solicitud y te responderá lo antes posible.\n\n**¡Tu experiencia en Nébula Eterna es nuestra prioridad!**",
+          "roleId": null
+        },
+        "beneficios": {
+          "key": "beneficios",
+          "label": "Beneficios",
+          "emoji": "<:emoji_beneficios_512:1577736644562522232>",
+          "description": "Consulta sobre rangos y recompensas.",
+          "welcomeMessage": "# <:emoji_beneficios_512:1577736644562522232>  CENTRO DE BENEFICIOS\n\n¡Hola, {user}! Bienvenido al centro de beneficios de **Nébula Eterna**.\n\n¿Tienes alguna consulta sobre las recompensas, ventajas o beneficios correspondientes a tus rangos y roles dentro del servidor? ¡Estamos aquí para orientarte!\n\n**✦ ¿Qué beneficio deseas consultar?**\nExplica detalladamente tu consulta e indica el rango, rol o beneficio relacionado con tu solicitud para que nuestro equipo pueda ayudarte.\n\nNuestro equipo revisará tu caso y te proporcionará toda la información necesaria.\n\n**¡Queremos que disfrutes al máximo de cada uno de tus beneficios!**",
+          "roleId": null
+        },
+        "reportes": {
+          "key": "reportes",
+          "label": "Reportes",
+          "emoji": "<:emoji_reportes_512:1577736661016518697>",
+          "description": "Denuncias sobre usuarios o staff. Adjunta pruebas.",
+          "welcomeMessage": "# <:emoji_reportes_512:1577736661016518697>  CENTRO DE REPORTES\n\n¡Hola, {user}! Bienvenido al centro de reportes de **Nébula Eterna**.\n\n¿Has presenciado alguna infracción de las normas o algún comportamiento inadecuado por parte de un usuario o miembro del Staff? Este es el espacio indicado para informarlo.\n\n**✦ ¿Qué sucedió?**\nDescribe detalladamente los hechos, identifica al usuario involucrado y adjunta todas las pruebas disponibles, como capturas de pantalla o grabaciones.\n\nNuestro equipo analizará cuidadosamente la situación y tomará las medidas correspondientes.\n\n**¡Tu colaboración es fundamental para mantener una comunidad segura y agradable!**",
+          "roleId": null
+        },
+        "postulaciones": {
+          "key": "postulaciones",
+          "label": "Postulaciones",
+          "emoji": "<:emoji_postulaciones_512:1577736652984553685>",
+          "description": "Solicitudes para ingresar al staff.",
+          "welcomeMessage": "# <:emoji_postulaciones_512:1577736652984553685>  CENTRO DE POSTULACIONES\n\n¡Hola, {user}! Bienvenido al centro de postulaciones de **Nébula Eterna**.\n\n¿Te gustaría formar parte de nuestro equipo Staff o participar en alguna de las oportunidades disponibles dentro de nuestra comunidad? ¡Nos alegra conocer tu interés!\n\n**✦ ¡Queremos conocerte!**\nCuéntanos sobre ti, tus habilidades, experiencia y las razones por las que deseas formar parte de nuestro equipo.\n\nRecuerda revisar los requisitos establecidos y presentar tu solicitud con responsabilidad, sinceridad y compromiso.\n\nNuestro equipo evaluará tu postulación y se pondrá en contacto contigo cuando corresponda.\n\n**¡El próximo integrante de nuestro equipo podrías ser tú!**",
+          "roleId": "1577589471225053204"
+        }
+      },
+      "activeTickets": {}
+    }
+  }
+}

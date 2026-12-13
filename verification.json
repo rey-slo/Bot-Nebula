@@ -1,0 +1,567 @@
+{
+  "guilds": {
+    "1577587173664886845": {
+      "config": {
+        "enabled": true,
+        "verificationChannelId": "1581403943680868402",
+        "unverifiedRoleId": "1577589579563802748",
+        "verifiedRoleId": "1577589578888642570",
+        "logsChannelId": "1577589696882679829",
+        "reviewChannelId": "1581426582579449897",
+        "panelEmbed": {
+          "title": "<:verificado:1578525172930183190> VERIFICACIÓN REQUERIDA",
+          "description": "Viajero, estás frente a las puertas de Nébula Eterna, una galaxia de juegos, eventos y buena charla.\n\nPresiona **VERIFICAR** para demostrar que eres humano y entrar.\n\n¿Problemas? Ve a <#1577589631568969889>",
+          "color": 41200,
+          "thumbnailUrl": "https://images-ext-1.discordapp.net/external/oO-mMpPqaH-8OrDiiG6CukuJ3SjaQSC7S3Ygx3SUPmM/%3Fformat%3Dwebp/https/images-ext-1.discordapp.net/external/uZTjKJ5bD6t-g-pb_GbJ2gi8EMuAPOWCsXwVBqFz6b4/https/i.pinimg.com/736x/7c/b7/dd/7cb7ddaaab0cb10a19286876ec56b060.jpg?format=webp",
+          "imageUrl": "https://images-ext-1.discordapp.net/external/oO-mMpPqaH-8OrDiiG6CukuJ3SjaQSC7S3Ygx3SUPmM/%3Fformat%3Dwebp/https/images-ext-1.discordapp.net/external/uZTjKJ5bD6t-g-pb_GbJ2gi8EMuAPOWCsXwVBqFz6b4/https/i.pinimg.com/736x/7c/b7/dd/7cb7ddaaab0cb10a19286876ec56b060.jpg?format=webp",
+          "footerText": "Sistema de Seguridad • Nébula Eterna",
+          "buttonLabel": "VERIFICAR"
+        },
+        "accountSecurity": {
+          "minAccountAgeDays": 7,
+          "requireAvatar": false,
+          "requireMfaOAuth": false,
+          "blockDisposableEmail": true,
+          "useOAuth2": false
+        },
+        "alternativeAccounts": {
+          "enabled": true,
+          "checkNetworkHash": true,
+          "checkNameSimilarity": true,
+          "nameSimilarityThreshold": 0.8,
+          "checkPostBanJoinWindowMinutes": 60,
+          "networkHashRetentionHours": 72
+        },
+        "networkIntel": {
+          "blockVpnProxy": false,
+          "geoblockMode": "disabled",
+          "countries": []
+        },
+        "browserSecurity": {
+          "captchaMode": "svg",
+          "honeypotEnabled": true,
+          "automationChecksEnabled": true,
+          "minSubmitSeconds": 2,
+          "csrfStrict": true
+        },
+        "deviceSecurity": {
+          "blockKnownHeadless": true,
+          "requireAcceptLanguage": true,
+          "maxConcurrentSessionsPerUser": 5
+        },
+        "verificationRules": {
+          "maxAttemptsPerWindow": 3,
+          "attemptWindowMinutes": 15,
+          "linkExpiryMinutes": 5,
+          "sanctionAction": "deny",
+          "timeoutMinutes": 60,
+          "deferWelcomeAutorole": true
+        },
+        "riskEngine": {
+          "reviewThreshold": 40,
+          "blockThreshold": 75,
+          "weights": {
+            "lowAccountAge": 25,
+            "noAvatar": 15,
+            "noMfa": 15,
+            "disposableEmail": 35,
+            "altNetworkMatch": 45,
+            "altNameMatch": 25,
+            "altSubnetMatch": 20,
+            "postBanJoin": 30,
+            "vpnProxy": 40,
+            "geoBlocked": 50,
+            "browserBotSignal": 60,
+            "deviceHeadlessSignal": 40,
+            "priorFailedAttempt": 15,
+            "raidModeBonus": 20
+          }
+        },
+        "advanced": {
+          "requireConsent": true,
+          "consentText": "Al continuar, autorizas la verificación temporal de tus datos de cuenta y señales técnicas de seguridad (sin almacenar IPs en texto claro) para proteger a Nébula Eterna contra bots y multicuentas.",
+          "logRetentionDays": 30,
+          "maxLogsStored": 400,
+          "encryptStoredNotes": true
+        }
+      },
+      "whitelist": [],
+      "blacklist": [],
+      "manualReviews": {},
+      "userAttempts": {
+        "1432865649012506780": {
+          "count": 1,
+          "windowStart": 1797113141426,
+          "totalFails": 0
+        },
+        "1200856869716115569": {
+          "count": 2,
+          "windowStart": 1797112177448,
+          "totalFails": 0
+        },
+        "1068390702905569280": {
+          "count": 1,
+          "windowStart": 1797113373861,
+          "totalFails": 0
+        },
+        "1183154339569729670": {
+          "count": 1,
+          "windowStart": 1797116416575,
+          "totalFails": 0
+        },
+        "1313337007942012980": {
+          "count": 1,
+          "windowStart": 1797149259113,
+          "totalFails": 0
+        },
+        "736825898812309564": {
+          "count": 1,
+          "windowStart": 1797152154509,
+          "totalFails": 0
+        },
+        "715682058210377759": {
+          "count": 1,
+          "windowStart": 1797175646870,
+          "totalFails": 0
+        }
+      },
+      "networkHashes": [
+        {
+          "hash": "408d68dde5420cd527482393e48a621d1bdd89674cdf1d364023b48941327e0b",
+          "subnetHash": "e94b4e552caa00bff93132d82b4efe241b6cd75719d4bd5e376ebf2075bb4d5d",
+          "userId": "1200856869716115569",
+          "banned": false,
+          "createdAt": 1797112956640
+        },
+        {
+          "hash": "408d68dde5420cd527482393e48a621d1bdd89674cdf1d364023b48941327e0b",
+          "subnetHash": "e94b4e552caa00bff93132d82b4efe241b6cd75719d4bd5e376ebf2075bb4d5d",
+          "userId": "1432865649012506780",
+          "banned": false,
+          "createdAt": 1797113141427
+        },
+        {
+          "hash": "45f6121d9756124fd6ad2ac0de9810dffe169c879ceba0231e12510cb40a3d23",
+          "subnetHash": "78590f5fecdd988aac5b2311a2b76fdfbedb2dffc458c161ecd3dcb6129f65b7",
+          "userId": "1068390702905569280",
+          "banned": false,
+          "createdAt": 1797113373861
+        },
+        {
+          "hash": "278dac7aff4cda44920e844c936e7c8258dcaf9ec85a0321e217b9815179ca89",
+          "subnetHash": "4b2265a15c0caa4821e18964c25d0733c8d90b3d979cc30f384d215754de3b63",
+          "userId": "1183154339569729670",
+          "banned": false,
+          "createdAt": 1797116416576
+        },
+        {
+          "hash": "8e03b10b5ba0797bcc9dabf8e070413deff688118d60b062fbca4656ad2573b7",
+          "subnetHash": "35ac9a959a24f39b604d6f6da58a191be3a6d00e2df333c1f2e9ab5873339da9",
+          "userId": "1313337007942012980",
+          "banned": false,
+          "createdAt": 1797149259115
+        },
+        {
+          "hash": "926dd72b3bc346f006e931e05c3faaf82d1b4262cbbdf1f10afddb8038aa2aa5",
+          "subnetHash": "6785bf4536f396697049f0726b9002d5ca635454fdcf9433d7e835cfd4917f27",
+          "userId": "736825898812309564",
+          "banned": false,
+          "createdAt": 1797152154509
+        },
+        {
+          "hash": "6558ba798b5e6012fc20a499c358b8be0b872ec0c5912b2b4f85bc8f117b89db",
+          "subnetHash": "350d5db69e04b8fe0c9d293475d1b5cca265f048a1a011c4c29d2318a253ef9f",
+          "userId": "715682058210377759",
+          "banned": false,
+          "createdAt": 1797175646870
+        }
+      ],
+      "recentNames": [
+        {
+          "userId": "1200856869716115569",
+          "username": "rey_slo",
+          "timestamp": 1797112956640
+        },
+        {
+          "userId": "1432865649012506780",
+          "username": "fede_jki",
+          "timestamp": 1797113141427
+        },
+        {
+          "userId": "1068390702905569280",
+          "username": "valeriall8532",
+          "timestamp": 1797113373861
+        },
+        {
+          "userId": "1183154339569729670",
+          "username": "the.varela",
+          "timestamp": 1797116416576
+        },
+        {
+          "userId": "1313337007942012980",
+          "username": "ibezzz7",
+          "timestamp": 1797149259115
+        },
+        {
+          "userId": "736825898812309564",
+          "username": "godti",
+          "timestamp": 1797152154509
+        },
+        {
+          "userId": "715682058210377759",
+          "username": "ru314n5",
+          "timestamp": 1797175646870
+        }
+      ],
+      "logs": [
+        {
+          "id": 21,
+          "userId": "715682058210377759",
+          "userTag": "ru314n5",
+          "outcome": "approved",
+          "riskScore": 0,
+          "reasons": [],
+          "encryptedDetails": null,
+          "timestamp": 1797175647785
+        },
+        {
+          "id": 20,
+          "userId": "736825898812309564",
+          "userTag": "godti",
+          "outcome": "approved",
+          "riskScore": 0,
+          "reasons": [],
+          "encryptedDetails": null,
+          "timestamp": 1797152155852
+        },
+        {
+          "id": 19,
+          "userId": "1313337007942012980",
+          "userTag": "ibezzz7",
+          "outcome": "approved",
+          "riskScore": 0,
+          "reasons": [],
+          "encryptedDetails": null,
+          "timestamp": 1797149261077
+        },
+        {
+          "id": 18,
+          "userId": "1183154339569729670",
+          "userTag": "the.varela",
+          "outcome": "approved",
+          "riskScore": 0,
+          "reasons": [],
+          "encryptedDetails": null,
+          "timestamp": 1797116418504
+        },
+        {
+          "id": 17,
+          "userId": "1068390702905569280",
+          "userTag": "valeriall8532",
+          "outcome": "approved",
+          "riskScore": 0,
+          "reasons": [],
+          "encryptedDetails": null,
+          "timestamp": 1797113374819
+        },
+        {
+          "id": 16,
+          "userId": "1432865649012506780",
+          "userTag": "fede_jki",
+          "outcome": "manual_approved",
+          "riskScore": 45,
+          "reasons": [
+            "Aprobada en Discord por rey_slo"
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797113160337
+        },
+        {
+          "id": 15,
+          "userId": "1432865649012506780",
+          "userTag": "fede_jki",
+          "outcome": "review",
+          "riskScore": 45,
+          "reasons": [
+            "Coincidencia exacta de red con otra cuenta conocida (`1200856869716115569`)."
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797113141427
+        },
+        {
+          "id": 14,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "manual_approved",
+          "riskScore": 45,
+          "reasons": [
+            "Aprobada en Discord por fede_jki"
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797112967694
+        },
+        {
+          "id": 13,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "review",
+          "riskScore": 45,
+          "reasons": [
+            "Coincidencia exacta de red con otra cuenta conocida (`1432865649012506780`)."
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797112956641
+        },
+        {
+          "id": 12,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "manual_approved",
+          "riskScore": 45,
+          "reasons": [
+            "Aprobada en Discord por fede_jki"
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797112907929
+        },
+        {
+          "id": 11,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "review",
+          "riskScore": 45,
+          "reasons": [
+            "Coincidencia exacta de red con otra cuenta conocida (`1432865649012506780`)."
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797112177448
+        },
+        {
+          "id": 10,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "manual_rejected",
+          "riskScore": 45,
+          "reasons": [
+            "Rechazada en Discord por rey_slo"
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797111341722
+        },
+        {
+          "id": 9,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "review",
+          "riskScore": 45,
+          "reasons": [
+            "Coincidencia exacta de red con otra cuenta conocida (`1432865649012506780`)."
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797111335402
+        },
+        {
+          "id": 8,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "manual_rejected",
+          "riskScore": 45,
+          "reasons": [
+            "Rechazada en Discord por rey_slo"
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797110982027
+        },
+        {
+          "id": 7,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "review",
+          "riskScore": 45,
+          "reasons": [
+            "Coincidencia exacta de red con otra cuenta conocida (`1432865649012506780`)."
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797110945265
+        },
+        {
+          "id": 6,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "manual_rejected",
+          "riskScore": 45,
+          "reasons": [
+            "Rechazada en Discord por rey_slo"
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797110904007
+        },
+        {
+          "id": 5,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "review",
+          "riskScore": 45,
+          "reasons": [
+            "Coincidencia exacta de red con otra cuenta conocida (`1432865649012506780`)."
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797110897734
+        },
+        {
+          "id": 4,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "manual_approved",
+          "riskScore": 45,
+          "reasons": [
+            "Aprobada en Discord por rey_slo"
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797108395507
+        },
+        {
+          "id": 3,
+          "userId": "1200856869716115569",
+          "userTag": "rey_slo",
+          "outcome": "review",
+          "riskScore": 45,
+          "reasons": [
+            "Coincidencia exacta de red con otra cuenta conocida (`1432865649012506780`)."
+          ],
+          "encryptedDetails": null,
+          "timestamp": 1797108355735
+        },
+        {
+          "id": 2,
+          "userId": "1432865649012506780",
+          "userTag": "fede_jki",
+          "outcome": "approved",
+          "riskScore": 0,
+          "reasons": [],
+          "encryptedDetails": null,
+          "timestamp": 1797108315305
+        },
+        {
+          "id": 1,
+          "userId": "1432865649012506780",
+          "userTag": "fede_jki",
+          "outcome": "approved",
+          "riskScore": 0,
+          "reasons": [],
+          "encryptedDetails": null,
+          "timestamp": 1797107011906
+        }
+      ],
+      "nextLogId": 22,
+      "stats": {
+        "totalApproved": 7,
+        "totalManualApproved": 4,
+        "totalManualReviews": 7,
+        "totalBlocked": 3,
+        "totalAttempts": 15
+      }
+    },
+    "1560490268409598072": {
+      "config": {
+        "enabled": false,
+        "verificationChannelId": null,
+        "unverifiedRoleId": null,
+        "verifiedRoleId": null,
+        "logsChannelId": null,
+        "reviewChannelId": null,
+        "panelEmbed": {
+          "title": "VERIFICACIÓN REQUERIDA",
+          "description": "Viajero, estás frente a las puertas de **Nébula Eterna**, una galaxia de juegos, eventos y buena charla.\n\nPresiona **VERIFICAR** para demostrar que eres humano y entrar.",
+          "color": 43263,
+          "thumbnailUrl": null,
+          "imageUrl": null,
+          "footerText": "Sistema de Seguridad • Nébula Eterna",
+          "buttonLabel": "VERIFICAR"
+        },
+        "accountSecurity": {
+          "minAccountAgeDays": 7,
+          "requireAvatar": false,
+          "requireMfaOAuth": false,
+          "blockDisposableEmail": true,
+          "useOAuth2": false
+        },
+        "alternativeAccounts": {
+          "enabled": true,
+          "checkNetworkHash": true,
+          "checkNameSimilarity": true,
+          "nameSimilarityThreshold": 0.8,
+          "checkPostBanJoinWindowMinutes": 60,
+          "networkHashRetentionHours": 72
+        },
+        "networkIntel": {
+          "blockVpnProxy": false,
+          "geoblockMode": "disabled",
+          "countries": []
+        },
+        "browserSecurity": {
+          "captchaMode": "svg",
+          "honeypotEnabled": true,
+          "automationChecksEnabled": true,
+          "minSubmitSeconds": 2,
+          "csrfStrict": true
+        },
+        "deviceSecurity": {
+          "blockKnownHeadless": true,
+          "requireAcceptLanguage": true,
+          "maxConcurrentSessionsPerUser": 2
+        },
+        "verificationRules": {
+          "maxAttemptsPerWindow": 3,
+          "attemptWindowMinutes": 15,
+          "linkExpiryMinutes": 5,
+          "sanctionAction": "deny",
+          "timeoutMinutes": 60,
+          "deferWelcomeAutorole": true
+        },
+        "riskEngine": {
+          "reviewThreshold": 40,
+          "blockThreshold": 75,
+          "weights": {
+            "lowAccountAge": 25,
+            "noAvatar": 15,
+            "noMfa": 15,
+            "disposableEmail": 35,
+            "altNetworkMatch": 45,
+            "altNameMatch": 25,
+            "altSubnetMatch": 20,
+            "postBanJoin": 30,
+            "vpnProxy": 40,
+            "geoBlocked": 50,
+            "browserBotSignal": 60,
+            "deviceHeadlessSignal": 40,
+            "priorFailedAttempt": 15,
+            "raidModeBonus": 20
+          }
+        },
+        "advanced": {
+          "requireConsent": true,
+          "consentText": "Al continuar, autorizas la verificación temporal de tus datos de cuenta y señales técnicas de seguridad (sin almacenar IPs en texto claro) para proteger a Nébula Eterna contra bots y multicuentas.",
+          "logRetentionDays": 30,
+          "maxLogsStored": 400,
+          "encryptStoredNotes": true
+        }
+      },
+      "whitelist": [],
+      "blacklist": [],
+      "manualReviews": {},
+      "userAttempts": {},
+      "networkHashes": [],
+      "recentNames": [],
+      "logs": [],
+      "nextLogId": 1,
+      "stats": {
+        "totalApproved": 0,
+        "totalManualApproved": 0,
+        "totalManualReviews": 0,
+        "totalBlocked": 0,
+        "totalAttempts": 0
+      }
+    }
+  }
+}

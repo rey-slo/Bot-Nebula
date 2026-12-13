@@ -1,0 +1,70 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "welcome": {
+        "enabled": false,
+        "channelId": "1459261965041012951",
+        "embedName": null,
+        "title": "🌌 ¡Bienvenido/a a {server}!",
+        "description": "<a:diamante_latino:1559227317975261406>  ¡Bienvenido/a a Nébula Eterna! <a:diamante_latino:1559227317975261406> \nヾ(๑╹◡╹)ﾉ BIENVENID@ A NÉBULA \nHas cruzado la órbita y llegado a un rincón seguro en la inmensidad del cosmos.\n\nAquí, el ruido del exterior se pierde en el vacío y cada persona encuentra su lugar entre las estrellas.\n\n✦ Deja que el ruido del mundo se apague y brilla con nosotros.\n\n<a:Anotado:1255015731985387540> ANTES DE DESPEGAR\n<:09stars:1572770773591003136> Lee las reglas nebulares ⁠<#1459262133295517810>\n\n<:09stars:1572770773591003136> para conocer el servidor ve a ⁠⁠<#1562290331284799578>\n\n<:09stars:1572770773591003136> Encuentra a la tripulación en el ⁠⁠<#1459262897967599869>\nExplora, participa y disfruta de tu estancia.\n\nNo importa si llegas como polvo estelar o como supernova,\nen Nébula hay un lugar para tu luz.\n\nQuédate a orbitar.",
+        "color": 5793266,
+        "image": null,
+        "showAvatar": true,
+        "autoroleId": "1459319194763137076"
+      },
+      "goodbye": {
+        "enabled": false,
+        "channelId": null,
+        "title": "🌠 Alguien abandonó Nébula Eterna",
+        "description": "**{username}** ha salido de **{server}**.\nAhora somos **{memberCount} miembros**.",
+        "color": 15548997,
+        "image": null
+      },
+      "autorolePanels": {}
+    },
+    "1577587173664886845": {
+      "welcome": {
+        "enabled": true,
+        "channelId": "1577589619023814780",
+        "embedName": null,
+        "title": "<a:LE_star1:1577728908264997077> ¡Bienvenid@ a {server}!",
+        "description": "Hola {user}, has atravesado el horizonte de sucesos y aterrizado en nuestra estación. Ahora somos **{memberCount} viajeros** explorando el cosmos. \n\n<a:0moon_nebula:1577728890887999642> **PROTOCOLO DE ATERRIZAJE** <a:0moon_nebula:1577728890887999642> \n\n• **Reglas:** <#1577589620219056168> para mantener la paz en la galaxia.\n\n• **Info:** <#1577589681648832542> Conoce nuestros sistemas.\n\n• **Chat:** <#1577589621372493845> Únete a la tripulación\n\n*\"En la inmensidad del universo, tu luz acaba de encender una nueva estrella.\"*\n\nPrepárate para el despegue. ¡Nos vemos entre constelaciones!  <a:LE_star1:1577728908264997077>",
+        "color": 5793266,
+        "image": null,
+        "showAvatar": true,
+        "autoroleId": "1577589536668520500"
+      },
+      "goodbye": {
+        "enabled": false,
+        "channelId": null,
+        "title": "🌠 Alguien abandonó Nébula Eterna",
+        "description": "**{username}** ha salido de **{server}**.\nAhora somos **{memberCount} miembros**.",
+        "color": 15548997,
+        "image": null
+      },
+      "autorolePanels": {}
+    },
+    "1560490268409598072": {
+      "welcome": {
+        "enabled": false,
+        "channelId": null,
+        "embedName": null,
+        "title": "🌌 ¡Bienvenido/a a {server}!",
+        "description": "Hola {user}, nos alegra tenerte en **Nébula Eterna**.\nActualmente somos **{memberCount} miembros** en la comunidad.",
+        "color": 5793266,
+        "image": null,
+        "showAvatar": true,
+        "autoroleId": null
+      },
+      "goodbye": {
+        "enabled": false,
+        "channelId": null,
+        "title": "🌠 Alguien abandonó Nébula Eterna",
+        "description": "**{username}** ha salido de **{server}**.\nAhora somos **{memberCount} miembros**.",
+        "color": 15548997,
+        "image": null
+      },
+      "autorolePanels": {}
+    }
+  }
+}

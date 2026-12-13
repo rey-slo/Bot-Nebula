@@ -1,0 +1,58 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "adiós": {
+        "name": "adiós",
+        "title": null,
+        "description": "Bueno mañana me dicen todo.",
+        "color": 5793266,
+        "image": null,
+        "thumbnail": null,
+        "footer": null,
+        "footerIcon": null,
+        "author": null,
+        "authorIcon": null,
+        "url": null,
+        "timestamp": false,
+        "createdBy": "1200856869716115569",
+        "key": "adiós",
+        "createdAt": 1795660126477
+      },
+      "calamar": {
+        "name": "Calamar",
+        "title": null,
+        "description": "# 🦑 ¡JUEGOS DEL CALAMAR NÉBULA ETERNA! 🦑\n\n### <a:deco_navidad7:1565999485065236510> EDICIÓN NAVIDEÑA <a:deco_navidad7:1565999485065236510>\n\n<:puntorosado:1572609734236971080> ¡Tres días, cinco juegos y un solo campeón! Demuestra tus habilidades y lucha por alcanzar la victoria. 🏆\n\n<:puntomr:1572609726317863017> **FECHAS:** 2, 3 y 4 de diciembre.\n<:puntomr:1572609726317863017> **LUGAR:** <#1572649531667914874>\n\n<:puntorosado:1572609734236971080> Reacciona con <:madsquid:1572650497842745414> en <#1554715615976230982> para obtener el rol <@&1564105477011411024> y recibir las notificaciones.\n\n<:puntomr:1572609726317863017> Recuerda estar presente desde el primer juego. ¡No se permitirán incorporaciones una vez iniciada la competencia!\n\n### <a:deco_navidad7:1565999485065236510> ¡QUE COMIENCE EL JUEGO! <a:deco_navidad7:1565999485065236510>",
+        "color": 7799039,
+        "image": "https://media.discordapp.net/attachments/1554715615976230982/1572656097158766612/IMG-20261114-WA1056.jpg?ex=6b007b20&is=6aff29a0&hm=bdee61eb5439a1a6e0d90d887dbab53593966d1b7ea5c142377303f3a96c3d3a&format=webp&width=1280&height=641",
+        "thumbnail": null,
+        "footer": null,
+        "footerIcon": null,
+        "author": null,
+        "authorIcon": null,
+        "url": null,
+        "timestamp": true,
+        "createdBy": "1200856869716115569",
+        "key": "calamar",
+        "createdAt": 1795730321240
+      },
+      "invitacion oficial": {
+        "name": "Invitacion Oficial",
+        "title": "<:AdminRoleIcon:1556381560314396672>  ¡NUEVO ENLACE OFICIAL! <:AdminRoleIcon:1556381560314396672>",
+        "description": "Nébula Eterna continúa expandiéndose. A partir de ahora, este será nuestro enlace oficial de acceso a la comunidad.\n\nGuárdalo y compártelo con quienes quieran formar parte de nuestra galaxia.\n\n<:09stars:1572770773591003136> ÚNETE A NÉBULA ETERNA: <:09stars:1572770773591003136>\nhttps://discord.gg/nebula-nexus\n\n<a:aagurawave:1557531990507524117> ¡Una comunidad, una galaxia y un mismo destino! <a:aagurawave:1557531990507524117>",
+        "color": 12272,
+        "image": "https://cdn.discordapp.com/icons/1436570753083510948/a_38ada42b316d41a60e42345561dd38c2.gif?size=2048",
+        "thumbnail": null,
+        "footer": null,
+        "footerIcon": null,
+        "author": null,
+        "authorIcon": null,
+        "url": null,
+        "timestamp": true,
+        "createdBy": "1200856869716115569",
+        "key": "invitacion oficial",
+        "createdAt": 1795737819107
+      }
+    },
+    "1577587173664886845": {}
+  }
+}

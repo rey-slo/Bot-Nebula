@@ -1,0 +1,31 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "enabled": true,
+      "channelId": "1575185324953575544",
+      "intervalMs": 43200000,
+      "intervalLabel": "12 horas",
+      "nextRunAt": 1797215103647,
+      "lastRunAt": 1797171903647,
+      "runCount": 31
+    },
+    "1577587173664886845": {
+      "enabled": true,
+      "channelId": "1577589709423509623",
+      "intervalMs": 86400000,
+      "intervalLabel": "1 día",
+      "nextRunAt": 1797270064207,
+      "lastRunAt": 1797183664207,
+      "runCount": 9
+    },
+    "1560490268409598072": {
+      "enabled": false,
+      "channelId": null,
+      "intervalMs": 86400000,
+      "intervalLabel": "24 horas",
+      "nextRunAt": null,
+      "lastRunAt": null,
+      "runCount": 0
+    }
+  }
+}

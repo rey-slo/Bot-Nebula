@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "totalRequests": 3,
+  "byMode": {
+    "dev": 2,
+    "bot": 1
+  },
+  "inputTokens": 500799,
+  "outputTokens": 2707,
+  "users": {
+    "1200856869716115569": 3
+  }
+}

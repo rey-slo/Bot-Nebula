@@ -1,0 +1,218 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "antiraid": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1459319194763137076",
+          "1557587780270293002"
+        ],
+        "updatedAt": 1795892892179
+      },
+      "anuncio": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1459319194763137076",
+          "1557587780270293002"
+        ],
+        "updatedAt": 1795892962359
+      },
+      "automod": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1557587780270293002",
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893005727
+      },
+      "autorol": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1459319194763137076",
+          "1557587780270293002"
+        ],
+        "updatedAt": 1795893059537
+      },
+      "backup": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1459319194763137076",
+          "1557587780270293002"
+        ],
+        "updatedAt": 1795893137994
+      },
+      "ban": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [
+          "1459318922263138466",
+          "1555407126669824151",
+          "1558501667086012526"
+        ],
+        "denyRoles": [
+          "1459319040404099091",
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893304903
+      },
+      "bienvenida": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1557587780270293002",
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893335185
+      },
+      "clear": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [
+          "1557587780270293002"
+        ],
+        "denyRoles": [
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893381602
+      },
+      "embed-create": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [
+          "1557587780270293002"
+        ],
+        "denyRoles": [
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893458773
+      },
+      "embed-delete": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1557587780270293002",
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893498929
+      },
+      "embed-send": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [
+          "1557587780270293002"
+        ],
+        "denyRoles": [
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893548647
+      },
+      "kick": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [
+          "1459318922263138466"
+        ],
+        "denyRoles": [
+          "1459319194763137076",
+          "1557587780270293002"
+        ],
+        "updatedAt": 1795893641943
+      },
+      "lock": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [
+          "1558501667086012526",
+          "1459318922263138466"
+        ],
+        "denyRoles": [
+          "1459319040404099091",
+          "1555407126669824151"
+        ],
+        "updatedAt": 1795893709167
+      },
+      "panel-mods": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893766765
+      },
+      "permisos": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893788899
+      },
+      "say": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [
+          "1459318922263138466"
+        ],
+        "denyRoles": [
+          "1557587780270293002"
+        ],
+        "updatedAt": 1795893866567
+      },
+      "warn": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [
+          "1557587780270293002"
+        ],
+        "denyRoles": [
+          "1459319194763137076"
+        ],
+        "updatedAt": 1795893934473
+      }
+    },
+    "1560490268409598072": {},
+    "1577587173664886845": {
+      "antiraid": {
+        "mode": "whitelist",
+        "allowUsers": [],
+        "denyUsers": [],
+        "allowRoles": [],
+        "denyRoles": [
+          "1577589482964910080"
+        ],
+        "updatedAt": 1796854317080
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "config": {
+        "enabled": true,
+        "creatorChannelId": "1577016224070639657",
+        "categoryId": "1459294213085724938",
+        "defaultLimit": 1,
+        "fullRoomMinUsers": 10,
+        "fullRoomBonusMultiplier": 1.25
+      },
+      "activeRooms": {}
+    },
+    "1577587173664886845": {
+      "config": {
+        "enabled": true,
+        "creatorChannelId": "1577589729589858464",
+        "panelChannelId": null,
+        "categoryId": "1577589590842151022",
+        "defaultLimit": 1,
+        "fullRoomMinUsers": 10,
+        "fullRoomBonusMultiplier": 1.25
+      },
+      "activeRooms": {
+        "1581478478128218212": {
+          "channelId": "1581478478128218212",
+          "guildId": "1577587173664886845",
+          "ownerId": "1009449791111045242",
+          "panelMessageId": "1581478482737889363",
+          "theme": "charla",
+          "locked": false,
+          "createdAt": 1797124252098
+        },
+        "1581522247275913376": {
+          "channelId": "1581522247275913376",
+          "guildId": "1577587173664886845",
+          "ownerId": "1469770615798890790",
+          "panelMessageId": "1581522252522987640",
+          "theme": "charla",
+          "locked": false,
+          "createdAt": 1797134687605
+        },
+        "1581625201584775328": {
+          "channelId": "1581625201584775328",
+          "guildId": "1577587173664886845",
+          "ownerId": "1537100498480668724",
+          "panelMessageId": "1581625206877720579",
+          "theme": "charla",
+          "locked": false,
+          "createdAt": 1797159233750
+        },
+        "1581760638051549204": {
+          "channelId": "1581760638051549204",
+          "guildId": "1577587173664886845",
+          "ownerId": "1200856869716115569",
+          "panelMessageId": "1581760646452613123",
+          "theme": "gaming",
+          "locked": true,
+          "createdAt": 1797191525187
+        }
+      }
+    },
+    "1560490268409598072": {
+      "config": {
+        "enabled": false,
+        "creatorChannelId": null,
+        "panelChannelId": null,
+        "categoryId": null,
+        "defaultLimit": 0,
+        "fullRoomMinUsers": 5,
+        "fullRoomBonusMultiplier": 1.25
+      },
+      "activeRooms": {}
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "guilds": {
+    "1436570753083510948": {
+      "enabled": true,
+      "minXp": 37,
+      "maxXp": 37,
+      "cooldownSeconds": 47,
+      "antiSpam": {
+        "minLength": 1,
+        "maxBurstMessages": 7,
+        "burstWindowSeconds": 8,
+        "penaltySeconds": 300
+      },
+      "channelMode": "all_except_excluded",
+      "enabledChannels": [
+        "1459262897967599869"
+      ],
+      "excludedChannels": [],
+      "roleMultipliers": {},
+      "formula": {
+        "type": "standard",
+        "baseXp": 155,
+        "linear": 60,
+        "exponent": 2
+      },
+      "levelUp": {
+        "enabled": true,
+        "channelId": "1566128135328497666",
+        "message": "<a:deco_navidad1:1565999492891672718>  ¡Felicidades {user}! Alcanzaste el **Nivel {level}** y desbloqueaste el rol {reward}."
+      },
+      "rewards": {
+        "10": {
+          "roleId": "1563305640066289834",
+          "title": null
+        },
+        "20": {
+          "roleId": "1563305687776493759",
+          "title": null
+        },
+        "30": {
+          "roleId": "1563305859759611924",
+          "title": null
+        },
+        "40": {
+          "roleId": "1563306239465881640",
+          "title": null
+        }
+      },
+      "voice": {
+        "enabled": true,
+        "minXp": 20,
+        "maxXp": 20,
+        "intervalSeconds": 60,
+        "minHumanMembers": 1,
+        "ignoreDeafened": true,
+        "ignoreMuted": false,
+        "ignoreAfkChannel": true
+      }
+    },
+    "1560490268409598072": {
+      "enabled": true,
+      "minXp": 15,
+      "maxXp": 25,
+      "cooldownSeconds": 60,
+      "voice": {
+        "enabled": true,
+        "minXp": 10,
+        "maxXp": 20,
+        "intervalSeconds": 60,
+        "minHumanMembers": 2,
+        "ignoreDeafened": true,
+        "ignoreMuted": false,
+        "ignoreAfkChannel": true
+      },
+      "antiSpam": {
+        "minLength": 5,
+        "maxBurstMessages": 5,
+        "burstWindowSeconds": 8,
+        "penaltySeconds": 180
+      },
+      "channelMode": "all_except_excluded",
+      "enabledChannels": [],
+      "excludedChannels": [],
+      "roleMultipliers": {},
+      "formula": {
+        "type": "standard",
+        "baseXp": 100,
+        "linear": 50,
+        "exponent": 1.5
+      },
+      "levelUp": {
+        "enabled": true,
+        "channelId": null,
+        "message": "🎁 ¡Felicidades {user}! Alcanzaste el **Nivel {level}** y obtuviste el rol {reward} en **Nébula Eterna**."
+      },
+      "rewards": {}
+    },
+    "1577587173664886845": {
+      "enabled": true,
+      "minXp": 37,
+      "maxXp": 37,
+      "cooldownSeconds": 47,
+      "voice": {
+        "enabled": true,
+        "minXp": 20,
+        "maxXp": 20,
+        "intervalSeconds": 60,
+        "minHumanMembers": 1,
+        "ignoreDeafened": true,
+        "ignoreMuted": false,
+        "ignoreAfkChannel": true
+      },
+      "antiSpam": {
+        "minLength": 5,
+        "maxBurstMessages": 5,
+        "burstWindowSeconds": 8,
+        "penaltySeconds": 180
+      },
+      "channelMode": "all_except_excluded",
+      "enabledChannels": [
+        "1577589621372493845"
+      ],
+      "excludedChannels": [],
+      "roleMultipliers": {},
+      "formula": {
+        "type": "standard",
+        "baseXp": 155,
+        "linear": 60,
+        "exponent": 1.5
+      },
+      "levelUp": {
+        "enabled": true,
+        "channelId": "1577589684127793272",
+        "message": "🎁 ¡Felicidades {user}! Alcanzaste el **Nivel {level}** y obtuviste el rol {reward} en **Nébula Eterna**."
+      },
+      "rewards": {
+        "10": {
+          "roleId": "1577589509619712000",
+          "title": null
+        },
+        "20": {
+          "roleId": "1577589508273209437",
+          "title": null
+        },
+        "30": {
+          "roleId": "1577589507409191032",
+          "title": null
+        },
+        "40": {
+          "roleId": "1577589506268205128",
+          "title": null
+        }
+      }
+    }
+  }
+}
